@@ -1,10 +1,10 @@
-{
+﻿{
   "version": "2.0.0",
-  "revision": 202612221201,
+  "revision": 202612221615,
   "url": "https://github.com/Witerwort/li-miaomiao-tools/releases/download/v2.0.0/kanhai-suite-2.0.0.zip",
-  "sha256": "30BF5BC9A2EB263660DC98E2F35DBC0529F71669FB3505FE94EAC5E2448F23EE",
-  "size": 244716977,
-  "notes": "栗子看海工具 2.0.0 新增败军归途、因果与复仇、人物全随机、击破排行、抖音弹幕查询和通用武将。升级前请保存进度，退出游戏和工具，备份安装目录与个人数据。",
+  "sha256": "2F76E61D99AD05D6EA7978D90BB7C548B5A15222AA8E12EA42F4FF3E95C8F489",
+  "size": 245735808,
+  "notes": "2.0.0 修订版加入十种自建个性战斗效果、旧部相随、故国奖励和恩怨分值预设。升级后请退出游戏，在对应主程序重新应用旧版败军归途。",
   "layout": "native",
   "requiredFiles": [
     "🌰看海工具.exe",
