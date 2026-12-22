@@ -1,23 +1,23 @@
 {
-  "version": "1.2.6",
-  "revision": 202611242200,
-  "url": "https://github.com/Witerwort/li-miaomiao-tools/releases/download/v1.2.6/kanhai-suite-1.2.6.zip",
-  "sha256": "731409613a81c60c07fa85634790a910b0e42c8285716bf83baba8d467f9c0dd",
-  "size": 251683634,
-  "notes": "战局实时编辑、按城市距离补全亲爱和厌恶、新增 041 与 042 个性效果、修正战斗组件的启动加载。升级后退出游戏并重新应用开关。完整操作见包内 Word 与 PDF 说明书。",
+  "version": "2.0.0",
+  "revision": 202612221201,
+  "url": "https://github.com/Witerwort/li-miaomiao-tools/releases/download/v2.0.0/kanhai-suite-2.0.0.zip",
+  "sha256": "30BF5BC9A2EB263660DC98E2F35DBC0529F71669FB3505FE94EAC5E2448F23EE",
+  "size": 244716977,
+  "notes": "栗子看海工具 2.0.0 新增败军归途、因果与复仇、人物全随机、击破排行、抖音弹幕查询和通用武将。升级前请保存进度，退出游戏和工具，备份安装目录与个人数据。",
   "layout": "native",
   "requiredFiles": [
     "🌰看海工具.exe",
     "version-dll-assets/version.dll",
     "gate-assets/",
-    "fonts/FOT-KsoTouryu大字.otf",
-    "fonts/FOT-KsoTouryu小字.otf",
-    "fonts/STXINGKA.TTF",
-    "version-dll-assets/speed-battle.dll",
     "map-editor/python/python.exe",
     "map-editor/map-3d-editor/editor.py",
     "map-editor/map-3d-editor/static/field-scene.js",
-    "map-editor/native/WebView2Loader.dll"
+    "map-editor/native/WebView2Loader.dll",
+    "fonts/FOT-KsoTouryu大字.otf",
+    "fonts/FOT-KsoTouryu小字.otf",
+    "fonts/STXINGKA.TTF",
+    "version-dll-assets/speed-battle.dll"
   ],
   "protectedFiles": [
     "kanhai-config.json",
@@ -31,11 +31,9 @@
     "features/records/main_app_config.json",
     "features/records/capture-probe-verified.sha256",
     "features/records/_internal/main_app_config.json",
-    "features/bili/settings.json",
-    "features/records/data/",
-    "logs/"
+    "features/bili/settings.json"
   ],
   "minVersion": "1.2.0",
-  "bridgeCompatFiles": null,
-  "rollback": "不支持程序内降级：回滚请退出程序，解压 1.1.13 正式包后以其覆盖更新.ps1 重装；本次更新删除的旧组件在 <安装目录>\\.update-backups\\ 内。"
+  "bridgeCompatFiles": [],
+  "rollback": "不支持程序内降级。需要恢复时，请退出工具和游戏，先备份当前数据，再使用升级前的完整备份恢复。"
 }
