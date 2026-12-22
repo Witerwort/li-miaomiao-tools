@@ -1,10 +1,10 @@
 {
-  "version": "2.0.0",
-  "revision": 202612221615,
-  "url": "https://github.com/Witerwort/li-miaomiao-tools/releases/download/v2.0.0/kanhai-suite-2.0.0.zip",
-  "sha256": "2F76E61D99AD05D6EA7978D90BB7C548B5A15222AA8E12EA42F4FF3E95C8F489",
-  "size": 245735808,
-  "notes": "2.0.0 修订版加入十种自建个性战斗效果、旧部相随、故国奖励和恩怨分值预设。升级后请退出游戏，在对应主程序重新应用旧版败军归途。",
+  "version": "2.0.1",
+  "revision": 202612221805,
+  "url": "https://github.com/Witerwort/li-miaomiao-tools/releases/download/v2.0.1/kanhai-suite-2.0.1.zip",
+  "sha256": "D50172357E406D510799911246E814437511E7C559596F7131CA0500E6B24675",
+  "size": 245736137,
+  "notes": "抖音与 B站共用加兵、加钱、加粮开关。只查战绩请在连接前关闭三项。抖音网页补读支持资源指令，连续弹幕逐条处理，城市冷却仍生效。",
   "layout": "native",
   "requiredFiles": [
     "🌰看海工具.exe",
