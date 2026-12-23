@@ -1,10 +1,10 @@
 {
-  "version": "2.0.1",
-  "revision": 202612221805,
-  "url": "https://github.com/Witerwort/li-miaomiao-tools/releases/download/v2.0.1/kanhai-suite-2.0.1.zip",
-  "sha256": "D50172357E406D510799911246E814437511E7C559596F7131CA0500E6B24675",
-  "size": 245736137,
-  "notes": "抖音与 B站共用加兵、加钱、加粮开关。只查战绩请在连接前关闭三项。抖音网页补读支持资源指令，连续弹幕逐条处理，城市冷却仍生效。",
+  "version": "2.0.2",
+  "revision": 202612232055,
+  "url": "https://github.com/Witerwort/li-miaomiao-tools/releases/download/v2.0.2/kanhai-suite-2.0.2.zip",
+  "sha256": "8A82541A78AAE0C602214F61BFB9AA37A8C3211DB5C9AA23DEF1605448BC0AFA",
+  "size": 244068944,
+  "notes": "新增水友积分、曲海问答与事件转盘、模型接入，完善战绩文件管理和个性效果。升级前请备份工具目录、战绩库和存档。",
   "layout": "native",
   "requiredFiles": [
     "🌰看海工具.exe",
