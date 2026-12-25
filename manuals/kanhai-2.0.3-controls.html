@@ -1,0 +1,4992 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>栗子看海工具 2.0.3 界面索引</title><style>
+*{box-sizing:border-box}body{margin:0;padding:28px 16px;background:#f8f4ec;color:#292522;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}main{margin:auto;max-width:1000px;padding:clamp(15px,4vw,48px);background:#fff;border:1px solid #e4d9cb;border-radius:18px;overflow-wrap:anywhere}h1,h2,h3{line-height:1.3}h1{color:#733c23}a{color:#88431c}pre{padding:12px;overflow:auto;background:#f5f3ef}table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}td,th{border:1px solid #ded9d0;padding:6px 10px;min-width:100px;text-align:left}</style></head><body><main><nav><a href="../">返回下载页</a></nav><h1 id="控件选项与事件索引">控件、选项与事件索引</h1>
+<p>配合 <a href="kanhai-2.0.3-features.html">功能手册</a> 使用。这里列出静态 XAML 控件、地图网页控件、运行时表单中可识别的标签及数据表注册项。内部名称用于定位源文件。隐藏项和条件项仅在对应状态出现。自动索引不能证明所有操作均已实机通过。
+本次识别 896 项，包含重复页面中的同名操作和选项。</p>
+<h2 id="srcpresentationformationsformationeditorpagexaml">src/Presentation/Formations/FormationEditorPage.xaml</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>UserControl</td>
+<td>—</td>
+<td>DragOver → Page_DragOver，Drop → Page_Drop</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>PathBox</td>
+<td>KeyDown → Path_KeyDown，ToolTip 可输入路径，或拖放 fixdataex.s14 到此页面</td>
+</tr>
+<tr>
+<td>Button 选择文件</td>
+<td>—</td>
+<td>Click → Browse_Click</td>
+</tr>
+<tr>
+<td>Button 重新载入</td>
+<td>ReloadButton</td>
+<td>Click → Reload_Click</td>
+</tr>
+<tr>
+<td>Button 撤销</td>
+<td>—</td>
+<td>Click → Undo_Click</td>
+</tr>
+<tr>
+<td>Button 保存修改</td>
+<td>SaveButton</td>
+<td>Click → Save_Click</td>
+</tr>
+<tr>
+<td>Button 生成属性读取补丁</td>
+<td>—</td>
+<td>Click → Patch_Click</td>
+</tr>
+<tr>
+<td>DataGrid</td>
+<td>Formations</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn ID</td>
+<td>—</td>
+<td>IsReadOnly True</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 阵型</td>
+<td>—</td>
+<td>IsReadOnly True</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 职责</td>
+<td>—</td>
+<td>IsReadOnly True</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 费用</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTemplateColumn 远距离</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>CheckBox</td>
+<td>—</td>
+<td>Click → Ranged_Click</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 占领幅度3</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 占领幅度5</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 机动</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 攻军</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 攻城</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 破城</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 防御</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationmapmapterrainpagexaml">src/Presentation/Map/MapTerrainPage.xaml</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>UserControl</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Button 三维地图编辑</td>
+<td>—</td>
+<td>Click → Open3D_Click</td>
+</tr>
+<tr>
+<td>Button 打开其他游戏目录</td>
+<td>—</td>
+<td>Click → Open_Click</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationmodelconnectionsmodelconnectionspagexaml">src/Presentation/ModelConnections/ModelConnectionsPage.xaml</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>UserControl</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Button 新增</td>
+<td>NewButton</td>
+<td>Click → New_Click</td>
+</tr>
+<tr>
+<td>Button 重新读取</td>
+<td>ReloadButton</td>
+<td>Click → Reload_Click</td>
+</tr>
+<tr>
+<td>ListBox 接入配置列表</td>
+<td>ProfileList</td>
+<td>SelectionChanged → Profile_Changed</td>
+</tr>
+<tr>
+<td>Button 保存配置</td>
+<td>SaveButton</td>
+<td>Click → Save_Click</td>
+</tr>
+<tr>
+<td>Button 设为默认</td>
+<td>DefaultButton</td>
+<td>Click → Default_Click</td>
+</tr>
+<tr>
+<td>Button 删除配置</td>
+<td>DeleteButton</td>
+<td>Click → Delete_Click</td>
+</tr>
+<tr>
+<td>TextBox 配置名称</td>
+<td>NameBox</td>
+<td>TextChanged → Field_Changed，MaxLength 80</td>
+</tr>
+<tr>
+<td>ComboBox 服务商</td>
+<td>ProviderBox</td>
+<td>SelectionChanged → Provider_Changed</td>
+</tr>
+<tr>
+<td>TextBox API 基础地址</td>
+<td>BaseUrlBox</td>
+<td>TextChanged → Endpoint_Changed，MaxLength 2048，IsReadOnly True</td>
+</tr>
+<tr>
+<td>PasswordBox API 密钥</td>
+<td>KeyBox</td>
+<td>PasswordChanged → Key_Changed，MaxLength 4096</td>
+</tr>
+<tr>
+<td>CheckBox 保存时清除已存密钥</td>
+<td>ClearKeyBox</td>
+<td>Checked → ClearKey_Changed，Unchecked → ClearKey_Changed</td>
+</tr>
+<tr>
+<td>ComboBox 模型 ID</td>
+<td>ModelBox</td>
+<td>TextBoxBase.TextChanged → Field_Changed，SelectionChanged → Field_Changed</td>
+</tr>
+<tr>
+<td>Button 检测连接并获取模型</td>
+<td>TestButton</td>
+<td>Click → Test_Click</td>
+</tr>
+<tr>
+<td>Button 取消检测</td>
+<td>CancelTestButton</td>
+<td>Click → CancelTest_Click</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationregionsregioncitycomparisonwindowxaml">src/Presentation/Regions/RegionCityComparisonWindow.xaml</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Window 双城府域对比</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>ComboBox</td>
+<td>CityABox</td>
+<td>SelectionChanged → City_Changed</td>
+</tr>
+<tr>
+<td>Button ⇄ 互换</td>
+<td>SwapButton</td>
+<td>Click → Swap_Click，ToolTip 交换城市A与城市B</td>
+</tr>
+<tr>
+<td>ComboBox</td>
+<td>CityBBox</td>
+<td>SelectionChanged → City_Changed</td>
+</tr>
+<tr>
+<td>DataGrid</td>
+<td>LeftGrid</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 府</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 金钱</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 粮食</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 募兵</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 修改</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGrid</td>
+<td>RightGrid</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 府</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 金钱</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 粮食</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 募兵</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 修改</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGrid</td>
+<td>TotalsGrid</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 项目</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 城市 A</td>
+<td>ATotalColumn</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 城市 B</td>
+<td>BTotalColumn</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 差额 A − B</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 差额 / B</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationregionsregionincomepagexaml">src/Presentation/Regions/RegionIncomePage.xaml</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>UserControl</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Button 府目录</td>
+<td>DirectoryToggle</td>
+<td>Click → Directory_Click</td>
+</tr>
+<tr>
+<td>Button 打开剧本</td>
+<td>—</td>
+<td>Click → Open_Click</td>
+</tr>
+<tr>
+<td>Button 重新载入</td>
+<td>—</td>
+<td>Click → Reload_Click</td>
+</tr>
+<tr>
+<td>Button 双城对比</td>
+<td>CompareButton</td>
+<td>Click → Compare_Click</td>
+</tr>
+<tr>
+<td>Button 保存到剧本</td>
+<td>SaveButton</td>
+<td>Click → Save_Click</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>SearchBox</td>
+<td>TextChanged → Filter_Changed，ToolTip 搜索府名、都市圈或府编号</td>
+</tr>
+<tr>
+<td>ComboBox</td>
+<td>CityFilter</td>
+<td>SelectionChanged → CityFilter_Changed</td>
+</tr>
+<tr>
+<td>ListBox</td>
+<td>RegionList</td>
+<td>SelectionChanged → RegionList_Changed</td>
+</tr>
+<tr>
+<td>ComboBox</td>
+<td>MetricBox</td>
+<td>SelectionChanged → Metric_Changed</td>
+</tr>
+<tr>
+<td>ComboBoxItem 都市圈</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>ComboBoxItem 金钱</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>ComboBoxItem 粮食</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>ComboBoxItem 募兵</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>CheckBox 俯视</td>
+<td>TopDownBox</td>
+<td>Checked → View_Changed，Unchecked → View_Changed</td>
+</tr>
+<tr>
+<td>CheckBox 动态</td>
+<td>MotionBox</td>
+<td>Checked → Motion_Changed，Unchecked → Motion_Changed</td>
+</tr>
+<tr>
+<td>Button +</td>
+<td>—</td>
+<td>Click → ZoomIn_Click，ToolTip 放大</td>
+</tr>
+<tr>
+<td>Button −</td>
+<td>—</td>
+<td>Click → ZoomOut_Click，ToolTip 缩小</td>
+</tr>
+<tr>
+<td>Button 全图</td>
+<td>—</td>
+<td>Click → Fit_Click，ToolTip 回到全图</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>GoldBox</td>
+<td>TextChanged → Value_Changed</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>FoodBox</td>
+<td>TextChanged → Value_Changed</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>TroopsBox</td>
+<td>TextChanged → Value_Changed</td>
+</tr>
+<tr>
+<td>Button 定位此府</td>
+<td>—</td>
+<td>Click → Focus_Click</td>
+</tr>
+<tr>
+<td>Button 恢复此府</td>
+<td>—</td>
+<td>Click → ResetRegion_Click</td>
+</tr>
+<tr>
+<td>Expander 批量调整筛选结果</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>ComboBox</td>
+<td>BatchMode</td>
+<td>—</td>
+</tr>
+<tr>
+<td>ComboBoxItem 设置为固定数值</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>ComboBoxItem 按百分比缩放（100 = 不变）</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>BatchGold</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>BatchFood</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>BatchTroops</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Button 应用到筛选结果</td>
+<td>BatchButton</td>
+<td>Click → Batch_Click</td>
+</tr>
+<tr>
+<td>Button 撤销</td>
+<td>UndoButton</td>
+<td>Click → Undo_Click</td>
+</tr>
+<tr>
+<td>Button 恢复全部</td>
+<td>ResetAllButton</td>
+<td>Click → ResetAll_Click</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationrosterrosterpickerxaml">src/Presentation/Roster/RosterPicker.xaml</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ToggleButton</td>
+<td>Toggle</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationsettingsallianceadvancedwindowxaml">src/Presentation/Settings/AllianceAdvancedWindow.xaml</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Window 败军归途 · 高级设置</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Button 恢复默认</td>
+<td>ResetButton</td>
+<td>Click → Reset_Click</td>
+</tr>
+<tr>
+<td>Button 确认</td>
+<td>ConfirmButton</td>
+<td>Click → Confirm_Click</td>
+</tr>
+<tr>
+<td>Button 取消</td>
+<td>CancelButton</td>
+<td>Click → Cancel_Click</td>
+</tr>
+<tr>
+<td>TabItem 逃脱规则</td>
+<td>EscapeTab</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>StarScoreBox</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>QuotaPercentBox</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>EscapeUnder85Box</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>EscapeUnder90Box</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>EscapeUnder95Box</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>EscapeUnder100Box</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>EscapeAtLeast100Box</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TabItem 投奔选城</td>
+<td>DestinationTab</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>MaxHopsBox</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>FrontierWeightBox</td>
+<td>—</td>
+</tr>
+<tr>
+<td>CheckBox 同势力边城调任</td>
+<td>FrontierTransferBox</td>
+<td>—</td>
+</tr>
+<tr>
+<td>CheckBox 旧臣战场选将优先</td>
+<td>FrontierCombatBox</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>WeightRulerBox</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>WeightArrivedBox</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>WeightStrongBox</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>WeightWeakBox</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TabItem 亲友相随</td>
+<td>CompanionsTab</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>FollowSpouseOrOathBox</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>FollowFamilyBox</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>FollowMutualBox</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>FollowOneWayBox</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TabItem 残部兵力</td>
+<td>TroopsTab</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>SoldiersBox</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>WoundedBox</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>TroopsUnder70Box</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>TroopsUnder80Box</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>TroopsUnder90Box</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>TroopsUnder100Box</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>TroopsUnder110Box</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>TroopsAtLeast110Box</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TabItem 故国复仇</td>
+<td>RevengeTab</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationsettingsallianceplaywindowxaml">src/Presentation/Settings/AlliancePlayWindow.xaml</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Window 败军归途 · 分配示例</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationshellmainwindowxaml">src/Presentation/Shell/MainWindow.xaml</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FluentWindow 🌰看海工具</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Button</td>
+<td>ThemeToggleButton</td>
+<td>Click → ThemeToggle_Click，ToolTip 点击在 跟随系统 / 墨夜深色 / 暖昼宣纸 间切换</td>
+</tr>
+<tr>
+<td>Button 检查更新</td>
+<td>CheckUpdateButton</td>
+<td>Click → CheckUpdates_Click</td>
+</tr>
+<tr>
+<td>Button 一键更新</td>
+<td>InstallUpdateButton</td>
+<td>Click → InstallUpdate_Click</td>
+</tr>
+<tr>
+<td>Button</td>
+<td>GameNav</td>
+<td>Click → GameNav_Click</td>
+</tr>
+<tr>
+<td>Button</td>
+<td>RecordNav</td>
+<td>Click → RecordNav_Click</td>
+</tr>
+<tr>
+<td>Button</td>
+<td>LiveOfficerNav</td>
+<td>Click → LiveOfficerNav_Click</td>
+</tr>
+<tr>
+<td>Button</td>
+<td>BiliNav</td>
+<td>Click → BiliNav_Click</td>
+</tr>
+<tr>
+<td>Button</td>
+<td>RegionIncomeNav</td>
+<td>Click → RegionIncomeNav_Click</td>
+</tr>
+<tr>
+<td>Button</td>
+<td>TacticNav</td>
+<td>Click → TacticNav_Click</td>
+</tr>
+<tr>
+<td>Button</td>
+<td>FormationNav</td>
+<td>Click → FormationNav_Click</td>
+</tr>
+<tr>
+<td>Button</td>
+<td>MapTerrainNav</td>
+<td>Click → MapTerrainNav_Click</td>
+</tr>
+<tr>
+<td>Button</td>
+<td>PersonalityNav</td>
+<td>Click → PersonalityNav_Click</td>
+</tr>
+<tr>
+<td>Button</td>
+<td>OfficerNav</td>
+<td>Click → OfficerNav_Click</td>
+</tr>
+<tr>
+<td>Button</td>
+<td>EntertainmentNav</td>
+<td>Click → EntertainmentNav_Click</td>
+</tr>
+<tr>
+<td>Button</td>
+<td>ModelConnectionsNav</td>
+<td>Click → ModelConnectionsNav_Click</td>
+</tr>
+<tr>
+<td>Button 保存并应用</td>
+<td>—</td>
+<td>Click → Save_Click</td>
+</tr>
+<tr>
+<td>Button 刷新状态</td>
+<td>RefreshStateButton</td>
+<td>Click → Refresh_Click</td>
+</tr>
+<tr>
+<td>Button 启动游戏</td>
+<td>—</td>
+<td>Click → StartGame_Click</td>
+</tr>
+<tr>
+<td>Button 打开战绩监控</td>
+<td>—</td>
+<td>Click → RecordNav_Click</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>ExeBox</td>
+<td>IsReadOnly True</td>
+</tr>
+<tr>
+<td>Button 选择 EXE</td>
+<td>—</td>
+<td>Click → ChooseExe_Click</td>
+</tr>
+<tr>
+<td>Button 重建备份</td>
+<td>—</td>
+<td>Click → Rebaseline_Click</td>
+</tr>
+<tr>
+<td>ToggleSwitch</td>
+<td>BattlefieldSwitch</td>
+<td>Checked → Switch_Changed，Unchecked → Switch_Changed</td>
+</tr>
+<tr>
+<td>ToggleSwitch</td>
+<td>GateGarrisonSwitch</td>
+<td>Checked → Switch_Changed，Unchecked → Switch_Changed</td>
+</tr>
+<tr>
+<td>ToggleSwitch</td>
+<td>AllianceSwitch</td>
+<td>Checked → Switch_Changed，Unchecked → Switch_Changed</td>
+</tr>
+<tr>
+<td>Button 高级…</td>
+<td>AllianceAdvancedButton</td>
+<td>Click → AllianceAdvanced_Click，ToolTip 调整评分、距离、人数比例和士兵、伤兵</td>
+</tr>
+<tr>
+<td>Button 示例…</td>
+<td>AlliancePlayButton</td>
+<td>Click → AlliancePlay_Click，ToolTip 按当前设置查看分配示例，不改变游戏。</td>
+</tr>
+<tr>
+<td>Button 诊断</td>
+<td>AllianceDiagnosticsButton</td>
+<td>Click → AllianceDiagnostics_Click，ToolTip 游戏退出前读取两阶段结算诊断，打开已归档的中文日志。</td>
+</tr>
+<tr>
+<td>ToggleSwitch</td>
+<td>FakeNewsSwitch</td>
+<td>Checked → Switch_Changed，Unchecked → Switch_Changed</td>
+</tr>
+<tr>
+<td>Button 曲线…</td>
+<td>—</td>
+<td>Click → FakeNewsCurve_Click</td>
+</tr>
+<tr>
+<td>ToggleSwitch</td>
+<td>DamageRepairSwitch</td>
+<td>Checked → Switch_Changed，Unchecked → Switch_Changed</td>
+</tr>
+<tr>
+<td>ToggleSwitch</td>
+<td>YangpingSwitch</td>
+<td>Checked → Switch_Changed，Unchecked → Switch_Changed</td>
+</tr>
+<tr>
+<td>ToggleSwitch</td>
+<td>PolicySwitch</td>
+<td>Checked → Switch_Changed，Unchecked → Switch_Changed</td>
+</tr>
+<tr>
+<td>Button 格子…</td>
+<td>—</td>
+<td>Click → PolicyCapacity_Click</td>
+</tr>
+<tr>
+<td>Button 权重…</td>
+<td>—</td>
+<td>Click → PolicyWeights_Click</td>
+</tr>
+<tr>
+<td>ToggleSwitch</td>
+<td>MufuSwitch</td>
+<td>Checked → Switch_Changed，Unchecked → Switch_Changed</td>
+</tr>
+<tr>
+<td>ToggleSwitch</td>
+<td>TradePrioritySwitch</td>
+<td>Checked → Switch_Changed，Unchecked → Switch_Changed</td>
+</tr>
+<tr>
+<td>ToggleSwitch</td>
+<td>HeartSwitch</td>
+<td>Checked → Switch_Changed，Unchecked → Switch_Changed</td>
+</tr>
+<tr>
+<td>ToggleSwitch</td>
+<td>CustomSuccessionSwitch</td>
+<td>Checked → Switch_Changed，Unchecked → Switch_Changed</td>
+</tr>
+<tr>
+<td>ToggleSwitch</td>
+<td>AdjacencySwitch</td>
+<td>Checked → Switch_Changed，Unchecked → Switch_Changed</td>
+</tr>
+<tr>
+<td>ToggleSwitch</td>
+<td>GateSwitch</td>
+<td>Checked → Switch_Changed，Unchecked → Switch_Changed</td>
+</tr>
+<tr>
+<td>ToggleSwitch</td>
+<td>HookSwitch</td>
+<td>Checked → Switch_Changed，Unchecked → Switch_Changed</td>
+</tr>
+<tr>
+<td>ToggleSwitch</td>
+<td>SpeedFourSwitch</td>
+<td>Checked → Switch_Changed，Unchecked → Switch_Changed</td>
+</tr>
+<tr>
+<td>ToggleSwitch</td>
+<td>TooltipSwitch</td>
+<td>Checked → Switch_Changed，Unchecked → Switch_Changed</td>
+</tr>
+<tr>
+<td>ToggleSwitch</td>
+<td>CustomTraits28Switch</td>
+<td>Checked → Switch_Changed，Unchecked → Switch_Changed</td>
+</tr>
+<tr>
+<td>ToggleSwitch</td>
+<td>ObserverSaveSwitch</td>
+<td>Checked → Switch_Changed，Unchecked → Switch_Changed</td>
+</tr>
+<tr>
+<td>ToggleSwitch</td>
+<td>CustomOfficerSelectionSwitch</td>
+<td>Checked → Switch_Changed，Unchecked → Switch_Changed</td>
+</tr>
+<tr>
+<td>Button ＋</td>
+<td>EffectAdd</td>
+<td>Click → EditEffect，ToolTip 新增绑定</td>
+</tr>
+<tr>
+<td>Button 检查来源</td>
+<td>—</td>
+<td>Click → CheckEffects</td>
+</tr>
+<tr>
+<td>Button 撤销</td>
+<td>EffectUndo</td>
+<td>Click → UndoEffect，ToolTip 撤销上一步绑定修改</td>
+</tr>
+<tr>
+<td>Button 全部还原</td>
+<td>—</td>
+<td>Click → DiscardEffects，ToolTip 仅还原本区未应用的修改</td>
+</tr>
+<tr>
+<td>ComboBox</td>
+<td>EffectNumber</td>
+<td>SelectionChanged → NumberSelected，ToolTip 仅列已支持可用编号，新增时预选最小编号。040 保留原配转换，其他空位按可用效果选择。</td>
+</tr>
+<tr>
+<td>ComboBox</td>
+<td>EffectBehavior</td>
+<td>SelectionChanged → BehaviorSelected，ToolTip {Binding SelectedItem.ValueHint, RelativeSource={RelativeSource Self}}</td>
+</tr>
+<tr>
+<td>Button 确定</td>
+<td>StageButton</td>
+<td>Click → StageEffect</td>
+</tr>
+<tr>
+<td>Button 取消</td>
+<td>—</td>
+<td>Click → CancelEffect</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationtacticseffectguidewindowxaml">src/Presentation/Tactics/EffectGuideWindow.xaml</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Window 效果量设置说明</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGrid</td>
+<td>GuideGrid</td>
+<td>IsReadOnly True</td>
+</tr>
+<tr>
+<td>DataGridTextColumn ID</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 效果</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 效果量含义</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 现有数值参考</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 基准期间</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 游戏数据示例（量 / 期间 / 范围）</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DataGridTextColumn 范围含义</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Button 关闭</td>
+<td>—</td>
+<td>Click → Close_Click</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationtacticstacticmakerpagexaml">src/Presentation/Tactics/TacticMakerPage.xaml</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>UserControl</td>
+<td>—</td>
+<td>Loaded → Page_Loaded，DragOver → Page_DragOver，Drop → Page_Drop</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>PathBox</td>
+<td>KeyDown → Path_KeyDown，TextChanged → Path_TextChanged，ToolTip 输入路径按回车打开，或拖入 fixdataex.s14。重新载入只读取当前文档。</td>
+</tr>
+<tr>
+<td>Button 选择文件</td>
+<td>BrowseButton</td>
+<td>Click → Browse_Click</td>
+</tr>
+<tr>
+<td>Button 重新载入</td>
+<td>ReloadButton</td>
+<td>Click → Reload_Click</td>
+</tr>
+<tr>
+<td>Button 撤销</td>
+<td>—</td>
+<td>Click → Undo_Click</td>
+</tr>
+<tr>
+<td>Button 刷新预览</td>
+<td>RefreshPreviewButton</td>
+<td>Click → RefreshPreview_Click</td>
+</tr>
+<tr>
+<td>Button 导入标题图</td>
+<td>—</td>
+<td>Click → ImportTitle_Click</td>
+</tr>
+<tr>
+<td>Button 导出 PNG</td>
+<td>ExportPngButton</td>
+<td>Click → ExportPng_Click</td>
+</tr>
+<tr>
+<td>Button 保存到共享剧本</td>
+<td>SaveButton</td>
+<td>Click → Save_Click</td>
+</tr>
+<tr>
+<td>Button 只写标题贴图</td>
+<td>SaveTextureOnlyButton</td>
+<td>Click → SaveTextureOnly_Click</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>NameBox</td>
+<td>TextChanged → Name_TextChanged，MaxLength 4，ToolTip 战法名称，最多 4 个字</td>
+</tr>
+<tr>
+<td>TextBox</td>
+<td>PinyinBox</td>
+<td>ToolTip 可选；留空则由游戏自行显示</td>
+</tr>
+<tr>
+<td>ComboBox</td>
+<td>PaletteBox</td>
+<td>SelectionChanged → Palette_SelectionChanged</td>
+</tr>
+<tr>
+<td>ComboBox</td>
+<td>TitleEffectBox</td>
+<td>SelectionChanged → TitleEffect_SelectionChanged，ToolTip 静态效果直接画进标题图，不改变战法战斗效果；按 4 个 256px 字格分别生成。</td>
+</tr>
+<tr>
+<td>ComboBox</td>
+<td>CategoryBox</td>
+<td>SelectionChanged → Field_SelectionChanged</td>
+</tr>
+<tr>
+<td>ComboBox</td>
+<td>AbilityBox</td>
+<td>SelectionChanged → Field_SelectionChanged</td>
+</tr>
+<tr>
+<td>CheckBox 可对据点使用</td>
+<td>TargetBaseCheck</td>
+<td>Checked → Field_CheckedChanged，Unchecked → Field_CheckedChanged</td>
+</tr>
+<tr>
+<td>ComboBox</td>
+<td>BaseTacticBox</td>
+<td>SelectionChanged → Field_SelectionChanged</td>
+</tr>
+<tr>
+<td>ComboBox</td>
+<td>SlotBox</td>
+<td>SelectionChanged → Field_SelectionChanged</td>
+</tr>
+<tr>
+<td>Button 清空选中槽位</td>
+<td>DeleteSlotButton</td>
+<td>Click → DeleteSlot_Click，ToolTip 把选中的空槽恢复为原始占位记录；直接覆盖原文件，不生成备份</td>
+</tr>
+<tr>
+<td>CheckBox 仅改名称和拼音（保留基础记录效果）</td>
+<td>KeepTemplateCheck</td>
+<td>—</td>
+</tr>
+<tr>
+<td>CheckBox 同时写入游戏贴图（512×128 + 1024×256）</td>
+<td>ApplyTextureCheck</td>
+<td>ToolTip 从当前共享剧本自动定位 0002/ScreenLayout.rdb，直接写入大小标题图，不生成备份；需要先退出游戏。</td>
+</tr>
+<tr>
+<td>Button 效果量说明…</td>
+<td>—</td>
+<td>Click → EffectGuide_Click，ToolTip 查看不同效果的效果量基准、期间是否可填、推荐范围和游戏内示例</td>
+</tr>
+<tr>
+<td>ComboBox</td>
+<td>Effect1Box</td>
+<td>SelectionChanged → Field_SelectionChanged</td>
+</tr>
+<tr>
+<td>NumberBox</td>
+<td>Effect1ValueBox</td>
+<td>Minimum 0，Maximum 255</td>
+</tr>
+<tr>
+<td>NumberBox</td>
+<td>Effect1DurationBox</td>
+<td>Minimum 0，Maximum 63，ToolTip 属性增减、混乱、止步、挑衅、著火和全状态异常使用基准期间，单位为天（0–63）。软件自动换算内部数值。</td>
+</tr>
+<tr>
+<td>ComboBox</td>
+<td>Effect1RangeBox</td>
+<td>SelectionChanged → Field_SelectionChanged</td>
+</tr>
+<tr>
+<td>ComboBox</td>
+<td>Effect2Box</td>
+<td>SelectionChanged → Field_SelectionChanged</td>
+</tr>
+<tr>
+<td>NumberBox</td>
+<td>Effect2ValueBox</td>
+<td>Minimum 0，Maximum 255</td>
+</tr>
+<tr>
+<td>NumberBox</td>
+<td>Effect2DurationBox</td>
+<td>Minimum 0，Maximum 63，ToolTip 属性增减、混乱、止步、挑衅、著火和全状态异常使用基准期间，单位为天（0–63）。软件自动换算内部数值。</td>
+</tr>
+<tr>
+<td>ComboBox</td>
+<td>Effect2RangeBox</td>
+<td>SelectionChanged → Field_SelectionChanged</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationthemedarkthemexaml">src/Presentation/Theme/DarkTheme.xaml</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationthemelightthemexaml">src/Presentation/Theme/LightTheme.xaml</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="f07-map-3d-editorstaticindexhtml">F07 · map-3d-editor/static/index.html</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>查看 button</td>
+<td>inspect</td>
+<td>—</td>
+</tr>
+<tr>
+<td>地形＋贴图 button</td>
+<td>terrain</td>
+<td>—</td>
+</tr>
+<tr>
+<td>仅贴图 button</td>
+<td>material</td>
+<td>—</td>
+</tr>
+<tr>
+<td>府域 button</td>
+<td>area</td>
+<td>—</td>
+</tr>
+<tr>
+<td>抬高 button</td>
+<td>raise</td>
+<td>—</td>
+</tr>
+<tr>
+<td>降低 button</td>
+<td>lower</td>
+<td>—</td>
+</tr>
+<tr>
+<td>平滑 button</td>
+<td>smooth</td>
+<td>—</td>
+</tr>
+<tr>
+<td>据点 button</td>
+<td>site</td>
+<td>—</td>
+</tr>
+<tr>
+<td>近景 button</td>
+<td>detailView</td>
+<td>—</td>
+</tr>
+<tr>
+<td>全图 button</td>
+<td>overview</td>
+<td>—</td>
+</tr>
+<tr>
+<td>恢复原始地图 button</td>
+<td>resetMap</td>
+<td>—</td>
+</tr>
+<tr>
+<td>范围显示 select</td>
+<td>territoryMode</td>
+<td>—</td>
+</tr>
+<tr>
+<td>府域范围 option</td>
+<td>1</td>
+<td>value=1</td>
+</tr>
+<tr>
+<td>都市圈范围 option</td>
+<td>2</td>
+<td>value=2</td>
+</tr>
+<tr>
+<td>关闭范围 option</td>
+<td>0</td>
+<td>value=0</td>
+</tr>
+<tr>
+<td>府域与都市圈着色 input checkbox</td>
+<td>territoryFill</td>
+<td>—</td>
+</tr>
+<tr>
+<td>当前府域所属都市 select</td>
+<td>regionCity</td>
+<td>—</td>
+</tr>
+<tr>
+<td>暂存都市圈 button</td>
+<td>applyRegionCity</td>
+<td>—</td>
+</tr>
+<tr>
+<td>恢复原归属 button</td>
+<td>restoreRegionCity</td>
+<td>—</td>
+</tr>
+<tr>
+<td>目标地形 select</td>
+<td>terrain</td>
+<td>—</td>
+</tr>
+<tr>
+<td>原版地表材质 select</td>
+<td>nativeMaterial</td>
+<td>—</td>
+</tr>
+<tr>
+<td>所属府域 select</td>
+<td>area</td>
+<td>—</td>
+</tr>
+<tr>
+<td>拖动框选府域格子 input checkbox</td>
+<td>boxAreas</td>
+<td>—</td>
+</tr>
+<tr>
+<td>格子半径  input range</td>
+<td>tileRadius</td>
+<td>min=0 max=8 value=0</td>
+</tr>
+<tr>
+<td>多选格子后统一修改 input checkbox</td>
+<td>batchMode</td>
+<td>—</td>
+</tr>
+<tr>
+<td>应用（0 格） button</td>
+<td>applyBatch</td>
+<td>disabled=None</td>
+</tr>
+<tr>
+<td>清空选区 button</td>
+<td>clearBatch</td>
+<td>—</td>
+</tr>
+<tr>
+<td>高度笔刷半径  input range</td>
+<td>heightRadius</td>
+<td>min=3 max=150 value=25</td>
+</tr>
+<tr>
+<td>高度笔刷强度 input number</td>
+<td>heightAmount</td>
+<td>min=1 max=500 value=30</td>
+</tr>
+<tr>
+<td>撤销上次高度笔触 button</td>
+<td>undoStrokeBtn</td>
+<td>—</td>
+</tr>
+<tr>
+<td>当前据点 select</td>
+<td>siteChoice</td>
+<td>—</td>
+</tr>
+<tr>
+<td>定位 button</td>
+<td>locateSite</td>
+<td>—</td>
+</tr>
+<tr>
+<td>移动到选格 button</td>
+<td>moveSite</td>
+<td>—</td>
+</tr>
+<tr>
+<td>删除后接收府域 select</td>
+<td>siteReplacement</td>
+<td>—</td>
+</tr>
+<tr>
+<td>同时删除该都市圈的全部府 input checkbox</td>
+<td>deletePrefectures</td>
+<td>—</td>
+</tr>
+<tr>
+<td>将可通行地块分给相邻府域 input checkbox</td>
+<td>splitDeletedArea</td>
+<td>checked=None</td>
+</tr>
+<tr>
+<td>删除据点 button</td>
+<td>deleteSite</td>
+<td>—</td>
+</tr>
+<tr>
+<td>按名称、编号或都市圈筛选 input search</td>
+<td>siteFilter</td>
+<td>—</td>
+</tr>
+<tr>
+<td>多选据点（Ctrl 或 Shift） select</td>
+<td>batchSiteChoice</td>
+<td>—</td>
+</tr>
+<tr>
+<td>选中当前都市圈 button</td>
+<td>selectCircle</td>
+<td>—</td>
+</tr>
+<tr>
+<td>清空 button</td>
+<td>clearSites</td>
+<td>—</td>
+</tr>
+<tr>
+<td>批量删除的接收府域 select</td>
+<td>batchReplacement</td>
+<td>—</td>
+</tr>
+<tr>
+<td>改挂到都市圈 select</td>
+<td>deleteCity</td>
+<td>—</td>
+</tr>
+<tr>
+<td>预览批量删除 button</td>
+<td>batchDeleteSites</td>
+<td>—</td>
+</tr>
+<tr>
+<td>改挂到所选都市圈 button</td>
+<td>batchReassignSites</td>
+<td>—</td>
+</tr>
+<tr>
+<td>按道路与地形重划所选府域 button</td>
+<td>batchPartition</td>
+<td>—</td>
+</tr>
+<tr>
+<td>当前都市圈的目标府数 input number</td>
+<td>targetPrefectures</td>
+<td>min=1 max=100 value=8</td>
+</tr>
+<tr>
+<td>补足府数并预览划界 button</td>
+<td>fillPrefectures</td>
+<td>—</td>
+</tr>
+<tr>
+<td>input number</td>
+<td>regionGold</td>
+<td>min=0 max=65535 step=1</td>
+</tr>
+<tr>
+<td>input number</td>
+<td>regionFood</td>
+<td>min=0 max=65535 step=1</td>
+</tr>
+<tr>
+<td>input number</td>
+<td>regionTroops</td>
+<td>min=0 max=65535 step=1</td>
+</tr>
+<tr>
+<td>应用于当前据点 button</td>
+<td>applySiteIncome</td>
+<td>—</td>
+</tr>
+<tr>
+<td>应用于批量选中据点 button</td>
+<td>applyBatchIncome</td>
+<td>—</td>
+</tr>
+<tr>
+<td>新增据点名称 input</td>
+<td>siteName</td>
+<td>—</td>
+</tr>
+<tr>
+<td>据点类型 select</td>
+<td>siteKind</td>
+<td>—</td>
+</tr>
+<tr>
+<td>府 option</td>
+<td>15</td>
+<td>value=15</td>
+</tr>
+<tr>
+<td>都市 option</td>
+<td>16</td>
+<td>value=16</td>
+</tr>
+<tr>
+<td>关隘 option</td>
+<td>17</td>
+<td>value=17</td>
+</tr>
+<tr>
+<td>所属都市 select</td>
+<td>siteCity</td>
+<td>—</td>
+</tr>
+<tr>
+<td>在选格新增 button</td>
+<td>addSite</td>
+<td>—</td>
+</tr>
+<tr>
+<td>当前都市的连接目标 select</td>
+<td>sitePair</td>
+<td>—</td>
+</tr>
+<tr>
+<td>建立城市对 button</td>
+<td>linkSite</td>
+<td>—</td>
+</tr>
+<tr>
+<td>移除城市对 button</td>
+<td>unlinkSite</td>
+<td>—</td>
+</tr>
+<tr>
+<td>撤销上次据点操作 button</td>
+<td>undoSite</td>
+<td>—</td>
+</tr>
+<tr>
+<td>重做据点操作 button</td>
+<td>redoSite</td>
+<td>—</td>
+</tr>
+<tr>
+<td>工程或测试包名称 input</td>
+<td>exportName</td>
+<td>value=3D地图测试-01</td>
+</tr>
+<tr>
+<td>据点改动的目标剧本编号 input number</td>
+<td>scenarioNumber</td>
+<td>min=0 max=198 value=1</td>
+</tr>
+<tr>
+<td>保存到游戏目录 button</td>
+<td>saveGame</td>
+<td>—</td>
+</tr>
+<tr>
+<td>包含修改记录.json 的目录 input text</td>
+<td>recoveryFolder</td>
+<td>—</td>
+</tr>
+<tr>
+<td>核对并继续覆盖 button</td>
+<td>resumeGameSave</td>
+<td>—</td>
+</tr>
+<tr>
+<td>保存编辑工程 button</td>
+<td>saveDraft</td>
+<td>—</td>
+</tr>
+<tr>
+<td>按名称读取工程 button</td>
+<td>loadDraft</td>
+<td>—</td>
+</tr>
+<tr>
+<td>导出独立测试包 button</td>
+<td>exportBtn</td>
+<td>—</td>
+</tr>
+<tr>
+<td>导出地图设计 button</td>
+<td>exportDesign</td>
+<td>—</td>
+</tr>
+<tr>
+<td>保存原始地图副本 button</td>
+<td>exportOriginal</td>
+<td>—</td>
+</tr>
+<tr>
+<td>显示逻辑六角格线 input checkbox</td>
+<td>gridVisible</td>
+<td>—</td>
+</tr>
+<tr>
+<td>标记水陆不一致 input checkbox</td>
+<td>waterMismatch</td>
+<td>—</td>
+</tr>
+<tr>
+<td>显示河流和水域 input checkbox</td>
+<td>waterVisible</td>
+<td>checked=None</td>
+</tr>
+<tr>
+<td>水面标高（预览） input number</td>
+<td>waterLevel</td>
+<td>min=0 max=7000 step=5 value=300</td>
+</tr>
+<tr>
+<td>原版近景地表细节 input checkbox</td>
+<td>grassDetail</td>
+<td>checked=None</td>
+</tr>
+<tr>
+<td>城市、府、关隘与港口 input checkbox</td>
+<td>facilityVisible</td>
+<td>checked=None</td>
+</tr>
+<tr>
+<td>林木、草丛与农田 input checkbox</td>
+<td>plantVisible</td>
+<td>checked=None</td>
+</tr>
+<tr>
+<td>山崖、山石与地图建筑 input checkbox</td>
+<td>propVisible</td>
+<td>checked=None</td>
+</tr>
+<tr>
+<td>道路与地表贴花 input checkbox</td>
+<td>decalVisible</td>
+<td>checked=None</td>
+</tr>
+<tr>
+<td>画面曝光  input range</td>
+<td>exposure</td>
+<td>min=0.5 max=3 step=0.05 value=1.45</td>
+</tr>
+<tr>
+<td>X input number</td>
+<td>jumpX</td>
+<td>min=0 max=219 value=140</td>
+</tr>
+<tr>
+<td>Y input number</td>
+<td>jumpY</td>
+<td>min=0 max=219 value=63</td>
+</tr>
+<tr>
+<td>定位格子 button</td>
+<td>jumpBtn</td>
+<td>—</td>
+</tr>
+<tr>
+<td>高度增减 input number</td>
+<td>delta</td>
+<td>min=-500 max=500 step=5 value=0</td>
+</tr>
+<tr>
+<td>暂存单格 button</td>
+<td>applyBtn</td>
+<td>—</td>
+</tr>
+<tr>
+<td>撤销此格 button</td>
+<td>undoBtn</td>
+<td>—</td>
+</tr>
+<tr>
+<td>游戏目录 input</td>
+<td>gamePath</td>
+<td>—</td>
+</tr>
+<tr>
+<td>读取此目录 button</td>
+<td>openBtn</td>
+<td>—</td>
+</tr>
+<tr>
+<td>水平偏移 input number</td>
+<td>shiftX</td>
+<td>min=-80 max=80 value=-18</td>
+</tr>
+<tr>
+<td>垂直偏移 input number</td>
+<td>shiftY</td>
+<td>min=-80 max=80 value=8</td>
+</tr>
+<tr>
+<td>取消 button</td>
+<td>cancel</td>
+<td>value=cancel</td>
+</tr>
+<tr>
+<td>确认 button</td>
+<td>decisionApply</td>
+<td>value=apply</td>
+</tr>
+</tbody>
+</table>
+<h2 id="f11-livecatalogcs">F11 · LiveCatalog.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>全局信息</td>
+<td>Global</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>势力</td>
+<td>Force</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>势力外交</td>
+<td>Diplomacy</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>军团</td>
+<td>Corps</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>城市</td>
+<td>City</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>关隘</td>
+<td>Gate</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>区域</td>
+<td>Region</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>建筑</td>
+<td>Building</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>宝物</td>
+<td>Treasure</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>部队</td>
+<td>Army</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>战法书库存</td>
+<td>TacticBook</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>战法书目录</td>
+<td>TacticBookDefinition</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>外国</td>
+<td>Foreign</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>外国 · 势力交易进度</td>
+<td>ForeignTrade</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>登陆数据 · 自建武将</td>
+<td>RegisteredOfficer</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>登陆数据 · 自建个性</td>
+<td>RegisteredTrait</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>其它 · 地区</td>
+<td>GeographicRegion</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>其它 · 州</td>
+<td>State</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>其它 · 地形</td>
+<td>Terrain</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>其它 · 建筑定义</td>
+<td>Facility</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>其它 · 阵型</td>
+<td>Formation</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>其它 · 战法</td>
+<td>Tactic</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>其它 · 国号</td>
+<td>Kingdom</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>其它 · 官爵</td>
+<td>Rank</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>其它 · 官职</td>
+<td>Post</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>其它 · 主义</td>
+<td>Doctrine</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>其它 · 政策</td>
+<td>Policy</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>其它 · 固定个性</td>
+<td>Trait</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>其它 · 政策效果</td>
+<td>PolicyEffect</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>其它 · 地利</td>
+<td>Advantage</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+<tr>
+<td>其它 · 外国技术</td>
+<td>ForeignTechnology</td>
+<td>按当前战局选择记录，查看可编辑状态</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationrecordsnativerecordpreviewcs">src/Presentation/Records/NativeRecordPreview.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>启用抓捕探针（capture_hook）</td>
+<td>Content</td>
+<td>第 45 行</td>
+</tr>
+<tr>
+<td>调试模式（保存完整快照，占用更多空间）</td>
+<td>Content</td>
+<td>第 50 行</td>
+</tr>
+<tr>
+<td>默认精简，仅保留战绩与必要证据。模式在下次开始记录时生效。</td>
+<td>ToolTip</td>
+<td>第 51 行</td>
+</tr>
+<tr>
+<td>↻ 读取战绩</td>
+<td>Content</td>
+<td>第 78 行</td>
+</tr>
+<tr>
+<td>↓ 导出 Excel</td>
+<td>Content</td>
+<td>第 79 行</td>
+</tr>
+<tr>
+<td>保存采集设置</td>
+<td>Content</td>
+<td>第 80 行</td>
+</tr>
+<tr>
+<td>开始记录</td>
+<td>Content</td>
+<td>第 81 行</td>
+</tr>
+<tr>
+<td>停止记录</td>
+<td>Content</td>
+<td>第 82 行</td>
+</tr>
+<tr>
+<td>未找到本库备份</td>
+<td>Header</td>
+<td>第 354 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationrecordsnativerecordpreviewlayoutcs">src/Presentation/Records/NativeRecordPreview.Layout.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>浏览…</td>
+<td>Content</td>
+<td>第 82 行</td>
+</tr>
+<tr>
+<td>管理 ▾</td>
+<td>Content</td>
+<td>第 106 行</td>
+</tr>
+<tr>
+<td>运行审计</td>
+<td>Header</td>
+<td>第 109 行</td>
+</tr>
+<tr>
+<td>修复战绩…</td>
+<td>Header</td>
+<td>第 110 行</td>
+</tr>
+<tr>
+<td>删除整局…</td>
+<td>Header</td>
+<td>第 111 行</td>
+</tr>
+<tr>
+<td>精简本局并回收空间…</td>
+<td>Header</td>
+<td>第 112 行</td>
+</tr>
+<tr>
+<td>管理数据库备份</td>
+<td>Header</td>
+<td>第 113 行</td>
+</tr>
+<tr>
+<td>正在读取…</td>
+<td>Header</td>
+<td>第 114 行</td>
+</tr>
+<tr>
+<td>七页查询</td>
+<td>Header</td>
+<td>第 199 行</td>
+</tr>
+<tr>
+<td>战绩表</td>
+<td>Header</td>
+<td>第 210 行</td>
+</tr>
+<tr>
+<td>采集设置</td>
+<td>Header</td>
+<td>第 243 行</td>
+</tr>
+<tr>
+<td>↻ 刷新诊断</td>
+<td>Content</td>
+<td>第 310 行</td>
+</tr>
+<tr>
+<td>状态与日志</td>
+<td>Header</td>
+<td>第 320 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationrecordsnativerecordpreviewtablecs">src/Presentation/Records/NativeRecordPreview.Table.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>删除选中记录…</td>
+<td>Content</td>
+<td>第 63 行</td>
+</tr>
+<tr>
+<td>切换综合战绩和击破排行，按列名排序</td>
+<td>ToolTip</td>
+<td>第 108 行</td>
+</tr>
+<tr>
+<td>每页行数，点击列名排序</td>
+<td>ToolTip</td>
+<td>第 140 行</td>
+</tr>
+<tr>
+<td>上一页</td>
+<td>AddPageButton</td>
+<td>第 155 行</td>
+</tr>
+<tr>
+<td>下一页</td>
+<td>AddPageButton</td>
+<td>第 156 行</td>
+</tr>
+<tr>
+<td>＋ 添加条件</td>
+<td>Content</td>
+<td>第 365 行</td>
+</tr>
+<tr>
+<td>重置</td>
+<td>Content</td>
+<td>第 392 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationbilinativebilipreviewcs">src/Presentation/Bili/NativeBiliPreview.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>连接直播间</td>
+<td>Content</td>
+<td>第 70 行</td>
+</tr>
+<tr>
+<td>断开</td>
+<td>Content</td>
+<td>第 71 行</td>
+</tr>
+<tr>
+<td>重试扫码连接</td>
+<td>Content</td>
+<td>第 72 行</td>
+</tr>
+<tr>
+<td>打开悬浮字幕</td>
+<td>Content</td>
+<td>第 74 行</td>
+</tr>
+<tr>
+<td>弹幕与字幕设置</td>
+<td>Content</td>
+<td>第 75 行</td>
+</tr>
+<tr>
+<td>隐藏抖音网页</td>
+<td>DanmakuDouyinRoom</td>
+<td>第 208 行</td>
+</tr>
+<tr>
+<td>显示抖音网页</td>
+<td>DanmakuDouyinRoom</td>
+<td>第 208 行</td>
+</tr>
+<tr>
+<td>关闭悬浮字幕</td>
+<td>Content</td>
+<td>第 370 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationbilinativebilipreviewlayoutcs">src/Presentation/Bili/NativeBiliPreview.Layout.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B站（扫码登录）</td>
+<td>直播平台 · ComboBox</td>
+<td>第 124 行</td>
+</tr>
+<tr>
+<td>抖音</td>
+<td>直播平台 · ComboBox</td>
+<td>第 124 行</td>
+</tr>
+<tr>
+<td>扫码并连接</td>
+<td>DanmakuConnect</td>
+<td>第 135 行</td>
+</tr>
+<tr>
+<td>查看命令格式</td>
+<td>ToolTip</td>
+<td>第 165 行</td>
+</tr>
+<tr>
+<td>刷新弹幕页</td>
+<td>ToolTip</td>
+<td>第 170 行</td>
+</tr>
+<tr>
+<td>弹幕消息</td>
+<td>Header</td>
+<td>第 190 行</td>
+</tr>
+<tr>
+<td>清空</td>
+<td>Content</td>
+<td>第 213 行</td>
+</tr>
+<tr>
+<td>导出 CSV</td>
+<td>Content</td>
+<td>第 217 行</td>
+</tr>
+<tr>
+<td>接收时间</td>
+<td>Header</td>
+<td>第 240 行</td>
+</tr>
+<tr>
+<td>观众</td>
+<td>Header</td>
+<td>第 244 行</td>
+</tr>
+<tr>
+<td>弹幕内容</td>
+<td>Header</td>
+<td>第 248 行</td>
+</tr>
+<tr>
+<td>游戏与指令</td>
+<td>Header</td>
+<td>第 255 行</td>
+</tr>
+<tr>
+<td>刷新进程</td>
+<td>Content</td>
+<td>第 289 行</td>
+</tr>
+<tr>
+<td>输入弹幕指令测试</td>
+<td>ToolTip</td>
+<td>第 309 行</td>
+</tr>
+<tr>
+<td>执行</td>
+<td>Content</td>
+<td>第 312 行</td>
+</tr>
+<tr>
+<td>查看城市冷却</td>
+<td>Content</td>
+<td>第 323 行</td>
+</tr>
+<tr>
+<td>重置冷却</td>
+<td>Content</td>
+<td>第 327 行</td>
+</tr>
+<tr>
+<td>悬浮字幕</td>
+<td>Header</td>
+<td>第 335 行</td>
+</tr>
+<tr>
+<td>运行日志</td>
+<td>Header</td>
+<td>第 372 行</td>
+</tr>
+<tr>
+<td>重新自检</td>
+<td>Content</td>
+<td>第 389 行</td>
+</tr>
+<tr>
+<td>日志目录</td>
+<td>Content</td>
+<td>第 393 行</td>
+</tr>
+<tr>
+<td>清空日志</td>
+<td>Content</td>
+<td>第 397 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationbilinativebilipreviewpointscs">src/Presentation/Bili/NativeBiliPreview.Points.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>启用积分</td>
+<td>Content</td>
+<td>第 32 行</td>
+</tr>
+<tr>
+<td>高级选项</td>
+<td>Header</td>
+<td>第 36 行</td>
+</tr>
+<tr>
+<td>启用礼物积分</td>
+<td>Content</td>
+<td>第 39 行</td>
+</tr>
+<tr>
+<td>按价值</td>
+<td>礼物计分方式 · ComboBox</td>
+<td>第 41 行</td>
+</tr>
+<tr>
+<td>按件</td>
+<td>礼物计分方式 · ComboBox</td>
+<td>第 41 行</td>
+</tr>
+<tr>
+<td>水友积分</td>
+<td>Header</td>
+<td>第 61 行</td>
+</tr>
+<tr>
+<td>保存规则</td>
+<td>Button</td>
+<td>第 175 行</td>
+</tr>
+<tr>
+<td>查询免费 · 分值可自填，填 0 免扣或停发</td>
+<td>Label</td>
+<td>第 176 行</td>
+</tr>
+<tr>
+<td>资源扣分</td>
+<td>Label</td>
+<td>第 180 行</td>
+</tr>
+<tr>
+<td>加兵扣分</td>
+<td>ComboBox</td>
+<td>第 181 行</td>
+</tr>
+<tr>
+<td>加钱扣分</td>
+<td>ComboBox</td>
+<td>第 182 行</td>
+</tr>
+<tr>
+<td>加粮扣分</td>
+<td>ComboBox</td>
+<td>第 183 行</td>
+</tr>
+<tr>
+<td>杀敌奖励</td>
+<td>Label</td>
+<td>第 184 行</td>
+</tr>
+<tr>
+<td>每杀敌（兵）</td>
+<td>ComboBox</td>
+<td>第 185 行</td>
+</tr>
+<tr>
+<td>奖励积分</td>
+<td>ComboBox</td>
+<td>第 186 行</td>
+</tr>
+<tr>
+<td>每阵斩 1 将加</td>
+<td>ComboBox</td>
+<td>第 187 行</td>
+</tr>
+<tr>
+<td>请在战绩监控开启抓捕探针（含单挑），确认运行后在弹幕设置选择同一战绩库和局名。阵斩等待 15 秒以上复核。</td>
+<td>ToolTip</td>
+<td>第 188 行</td>
+</tr>
+<tr>
+<td>所选账号礼物余值</td>
+<td>TextBlock</td>
+<td>第 195 行</td>
+</tr>
+<tr>
+<td>关闭后停止礼物加分，保留原兑换规则和余值。修改后请点顶部「保存规则」。</td>
+<td>Label</td>
+<td>第 198 行</td>
+</tr>
+<tr>
+<td>礼物兑换</td>
+<td>Label</td>
+<td>第 201 行</td>
+</tr>
+<tr>
+<td>抖币数量</td>
+<td>ComboBox</td>
+<td>第 214 行</td>
+</tr>
+<tr>
+<td>抖音礼物加分</td>
+<td>ComboBox</td>
+<td>第 215 行</td>
+</tr>
+<tr>
+<td>电池数量</td>
+<td>ComboBox</td>
+<td>第 216 行</td>
+</tr>
+<tr>
+<td>B站礼物加分</td>
+<td>ComboBox</td>
+<td>第 217 行</td>
+</tr>
+<tr>
+<td>每件礼物加分</td>
+<td>ComboBox</td>
+<td>第 218 行</td>
+</tr>
+<tr>
+<td>刷新名单</td>
+<td>Button</td>
+<td>第 231 行</td>
+</tr>
+<tr>
+<td>右键水友可管理积分、武将和关联账号</td>
+<td>Label</td>
+<td>第 232 行</td>
+</tr>
+<tr>
+<td>选中名单中的水友后，也可以按 Shift+F10。主副账号共用积分和杀敌进度，发送「我的积分」可查余额。</td>
+<td>ToolTip</td>
+<td>第 235 行</td>
+</tr>
+<tr>
+<td>清除全部积分</td>
+<td>Button</td>
+<td>第 237 行</td>
+</tr>
+<tr>
+<td>平台 · 水友（账号）</td>
+<td>水友积分名单列</td>
+<td>第 245 行</td>
+</tr>
+<tr>
+<td>可用积分</td>
+<td>水友积分名单列</td>
+<td>第 246 行</td>
+</tr>
+<tr>
+<td>绑定武将 · 杀敌进度</td>
+<td>水友积分名单列</td>
+<td>第 246 行</td>
+</tr>
+<tr>
+<td>待识别（最近 50 条发言）</td>
+<td>Header</td>
+<td>第 259 行</td>
+</tr>
+<tr>
+<td>收起</td>
+<td>Content</td>
+<td>第 266 行</td>
+</tr>
+<tr>
+<td>当前操作水友</td>
+<td>TextBlock</td>
+<td>第 281 行</td>
+</tr>
+<tr>
+<td>清除该水友积分</td>
+<td>名单右键 · MenuItem</td>
+<td>第 373 行</td>
+</tr>
+<tr>
+<td>清零该水友的可用积分，关联账号的共用余额也会清零。</td>
+<td>ToolTip</td>
+<td>第 373 行</td>
+</tr>
+<tr>
+<td>调整积分</td>
+<td>名单右键 · MenuItem</td>
+<td>第 377 行</td>
+</tr>
+<tr>
+<td>输入正整数和可选备注。确认后加分或减分，余额不能为负。</td>
+<td>ToolTip</td>
+<td>第 377 行</td>
+</tr>
+<tr>
+<td>绑定武将</td>
+<td>名单右键 · MenuItem</td>
+<td>第 378 行</td>
+</tr>
+<tr>
+<td>读取自建武将档可提前长期绑定。读取本局武将可绑定战绩局内的武将。</td>
+<td>ToolTip</td>
+<td>第 378 行</td>
+</tr>
+<tr>
+<td>跨平台关联</td>
+<td>名单右键 · MenuItem</td>
+<td>第 379 行</td>
+</tr>
+<tr>
+<td>选择另一平台的账号。关联后共用积分和武将，解除时可分配副账号的积分。</td>
+<td>ToolTip</td>
+<td>第 379 行</td>
+</tr>
+<tr>
+<td>关联账号</td>
+<td>Button</td>
+<td>第 388 行</td>
+</tr>
+<tr>
+<td>解除时副账号分得</td>
+<td>Label</td>
+<td>第 389 行</td>
+</tr>
+<tr>
+<td>解除关联</td>
+<td>Button</td>
+<td>第 391 行</td>
+</tr>
+<tr>
+<td>分值</td>
+<td>Label</td>
+<td>第 397 行</td>
+</tr>
+<tr>
+<td>备注</td>
+<td>Label</td>
+<td>第 399 行</td>
+</tr>
+<tr>
+<td>加分</td>
+<td>Button</td>
+<td>第 401 行</td>
+</tr>
+<tr>
+<td>减分</td>
+<td>Button</td>
+<td>第 402 行</td>
+</tr>
+<tr>
+<td>读取武将</td>
+<td>Button</td>
+<td>第 418 行</td>
+</tr>
+<tr>
+<td>读取已配置游戏账号的 editdataexSC.s14。</td>
+<td>ToolTip</td>
+<td>第 419 行</td>
+</tr>
+<tr>
+<td>选择自建档</td>
+<td>Button</td>
+<td>第 420 行</td>
+</tr>
+<tr>
+<td>读取本局武将</td>
+<td>Button</td>
+<td>第 421 行</td>
+</tr>
+<tr>
+<td>选择自建武将文件</td>
+<td>Title</td>
+<td>第 430 行</td>
+</tr>
+<tr>
+<td>绑定</td>
+<td>Button</td>
+<td>第 455 行</td>
+</tr>
+<tr>
+<td>长期绑定</td>
+<td>Button</td>
+<td>第 456 行</td>
+</tr>
+<tr>
+<td>自建武将按编号和姓名核对战绩，确认后才累计奖励。刷新名单可查看上次核对状态。</td>
+<td>ToolTip</td>
+<td>第 457 行</td>
+</tr>
+<tr>
+<td>解绑</td>
+<td>Button</td>
+<td>第 458 行</td>
+</tr>
+<tr>
+<td>自建档武将可提前长期绑定。按局绑定请从「读取本局武将」选择。</td>
+<td>ToolTip</td>
+<td>第 459 行</td>
+</tr>
+<tr>
+<td>积分流水   ·   所选水友最近 100 笔，预留优先</td>
+<td>Label</td>
+<td>第 485 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationbilinativebilipreviewquizcs">src/Presentation/Bili/NativeBiliPreview.Quiz.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>授权模型读取所选剧本的候选武将姓名与五维条件</td>
+<td>Content</td>
+<td>第 29 行</td>
+</tr>
+<tr>
+<td>开始问答</td>
+<td>Content</td>
+<td>第 44 行</td>
+</tr>
+<tr>
+<td>停止问答</td>
+<td>Content</td>
+<td>第 45 行</td>
+</tr>
+<tr>
+<td>手动下一题</td>
+<td>Content</td>
+<td>第 46 行</td>
+</tr>
+<tr>
+<td>跳过本题</td>
+<td>Content</td>
+<td>第 47 行</td>
+</tr>
+<tr>
+<td>重试奖励</td>
+<td>Content</td>
+<td>第 48 行</td>
+</tr>
+<tr>
+<td>重试出题</td>
+<td>Content</td>
+<td>第 49 行</td>
+</tr>
+<tr>
+<td>暂停自动出题</td>
+<td>Content</td>
+<td>第 50 行</td>
+</tr>
+<tr>
+<td>提前提示</td>
+<td>Content</td>
+<td>第 51 行</td>
+</tr>
+<tr>
+<td>立即揭晓</td>
+<td>Content</td>
+<td>第 52 行</td>
+</tr>
+<tr>
+<td>停用本题</td>
+<td>Content</td>
+<td>第 53 行</td>
+</tr>
+<tr>
+<td>曲海问答</td>
+<td>Header</td>
+<td>第 109 行</td>
+</tr>
+<tr>
+<td>曲海版本</td>
+<td>ComboBox</td>
+<td>第 136 行</td>
+</tr>
+<tr>
+<td>题目难度</td>
+<td>ComboBox</td>
+<td>第 137 行</td>
+</tr>
+<tr>
+<td>开题间隔（分钟）</td>
+<td>ComboBox</td>
+<td>第 138 行</td>
+</tr>
+<tr>
+<td>模型</td>
+<td>ComboBox</td>
+<td>第 139 行</td>
+</tr>
+<tr>
+<td>本地剧本</td>
+<td>Header</td>
+<td>第 151 行</td>
+</tr>
+<tr>
+<td>选择本地剧本</td>
+<td>Content</td>
+<td>第 154 行</td>
+</tr>
+<tr>
+<td>清除剧本</td>
+<td>Content</td>
+<td>第 155 行</td>
+</tr>
+<tr>
+<td>指定城市转盘常开，独立于问答启停。发「转盘 成都」，中奖后按已设数量加兵或加粮，遵守城市冷却。</td>
+<td>TextBlock</td>
+<td>第 176 行</td>
+</tr>
+<tr>
+<td>最新模型回答（脱敏）</td>
+<td>Header</td>
+<td>第 244 行</td>
+</tr>
+<tr>
+<td>模型出题调试日志</td>
+<td>Header</td>
+<td>第 245 行</td>
+</tr>
+<tr>
+<td>仅主播查看答案与出处</td>
+<td>Header</td>
+<td>第 247 行</td>
+</tr>
+<tr>
+<td>选择武将剧本（只读）</td>
+<td>Title</td>
+<td>第 304 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationbilinativebilisettingswindowcs">src/Presentation/Bili/NativeBiliSettingsWindow.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>启用城市冷却</td>
+<td>Content</td>
+<td>第 69 行</td>
+</tr>
+<tr>
+<td>关闭城市冷却并保存后，会清除已保存的城市冷却计时。</td>
+<td>Hint</td>
+<td>第 73 行</td>
+</tr>
+<tr>
+<td>数据库留空时沿用自动查找；存档名留空时查询最新存档。战绩查询只读。</td>
+<td>Hint</td>
+<td>第 80 行</td>
+</tr>
+<tr>
+<td>分两栏显示</td>
+<td>Content</td>
+<td>第 100 行</td>
+</tr>
+<tr>
+<td>颜色使用 #RRGGBB 格式；大小与间距保存后在下次打开字幕时应用。</td>
+<td>Hint</td>
+<td>第 106 行</td>
+</tr>
+<tr>
+<td>弹幕功能设置</td>
+<td>Title</td>
+<td>第 111 行</td>
+</tr>
+<tr>
+<td>取消</td>
+<td>Content</td>
+<td>第 129 行</td>
+</tr>
+<tr>
+<td>保存设置</td>
+<td>Content</td>
+<td>第 133 行</td>
+</tr>
+<tr>
+<td>浏览…</td>
+<td>Content</td>
+<td>第 166 行</td>
+</tr>
+<tr>
+<td>选择战绩数据库</td>
+<td>Title</td>
+<td>第 172 行</td>
+</tr>
+<tr>
+<td>选择…</td>
+<td>Content</td>
+<td>第 269 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationbilibiliweblivewindowcs">src/Presentation/Bili/BiliWebLiveWindow.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>返回指定直播间</td>
+<td>Content</td>
+<td>第 25 行</td>
+</tr>
+<tr>
+<td>B站官方扫码登录</td>
+<td>Title</td>
+<td>第 56 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcnativerecordsinteractionrecordquerytablebuildercs">src/Native/Records/Interaction/RecordQueryTableBuilder.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>势力</td>
+<td>Text</td>
+<td>第 43 行</td>
+</tr>
+<tr>
+<td>君主</td>
+<td>Text</td>
+<td>第 44 行</td>
+</tr>
+<tr>
+<td>官职</td>
+<td>Text</td>
+<td>第 45 行</td>
+</tr>
+<tr>
+<td>当前城池</td>
+<td>NumberRange</td>
+<td>第 46 行</td>
+</tr>
+<tr>
+<td>最大城池</td>
+<td>NumberRange</td>
+<td>第 47 行</td>
+</tr>
+<tr>
+<td>状态</td>
+<td>Text</td>
+<td>第 48 行</td>
+</tr>
+<tr>
+<td>君主变化链</td>
+<td>Text</td>
+<td>第 49 行</td>
+</tr>
+<tr>
+<td>武将</td>
+<td>Text</td>
+<td>第 74 行</td>
+</tr>
+<tr>
+<td>现势力</td>
+<td>Text</td>
+<td>第 75 行</td>
+</tr>
+<tr>
+<td>变化次数</td>
+<td>NumberRange</td>
+<td>第 77 行</td>
+</tr>
+<tr>
+<td>伤害造成</td>
+<td>NumberRange</td>
+<td>第 103 行</td>
+</tr>
+<tr>
+<td>伤害承受</td>
+<td>NumberRange</td>
+<td>第 104 行</td>
+</tr>
+<tr>
+<td>单挑次数</td>
+<td>NumberRange</td>
+<td>第 105 行</td>
+</tr>
+<tr>
+<td>单挑对手</td>
+<td>Text</td>
+<td>第 106 行</td>
+</tr>
+<tr>
+<td>抓捕次数</td>
+<td>NumberRange</td>
+<td>第 107 行</td>
+</tr>
+<tr>
+<td>抓捕对象</td>
+<td>Text</td>
+<td>第 108 行</td>
+</tr>
+<tr>
+<td>被抓次数</td>
+<td>NumberRange</td>
+<td>第 109 行</td>
+</tr>
+<tr>
+<td>被谁抓</td>
+<td>Text</td>
+<td>第 110 行</td>
+</tr>
+<tr>
+<td>攻城</td>
+<td>NumberRange</td>
+<td>第 111 行</td>
+</tr>
+<tr>
+<td>攻关</td>
+<td>NumberRange</td>
+<td>第 112 行</td>
+</tr>
+<tr>
+<td>击杀</td>
+<td>NumberRange</td>
+<td>第 113 行</td>
+</tr>
+<tr>
+<td>阵亡</td>
+<td>NumberRange</td>
+<td>第 114 行</td>
+</tr>
+<tr>
+<td>击破敌队</td>
+<td>武将战绩筛选</td>
+<td>第 115 行</td>
+</tr>
+<tr>
+<td>自队覆灭</td>
+<td>武将战绩筛选</td>
+<td>第 115 行</td>
+</tr>
+<tr>
+<td>助攻</td>
+<td>武将战绩筛选</td>
+<td>第 115 行</td>
+</tr>
+<tr>
+<td>出征次数</td>
+<td>武将战绩筛选</td>
+<td>第 115 行</td>
+</tr>
+<tr>
+<td>擒王</td>
+<td>武将战绩筛选</td>
+<td>第 115 行</td>
+</tr>
+<tr>
+<td>灭国</td>
+<td>武将战绩筛选</td>
+<td>第 115 行</td>
+</tr>
+<tr>
+<td>净伤害</td>
+<td>武将战绩筛选</td>
+<td>第 115 行</td>
+</tr>
+<tr>
+<td>战损比</td>
+<td>武将战绩筛选</td>
+<td>第 115 行</td>
+</tr>
+<tr>
+<td>单挑胜率</td>
+<td>武将战绩筛选</td>
+<td>第 115 行</td>
+</tr>
+<tr>
+<td>最长连胜</td>
+<td>武将战绩筛选</td>
+<td>第 115 行</td>
+</tr>
+<tr>
+<td>击破对手</td>
+<td>武将战绩筛选</td>
+<td>第 115 行</td>
+</tr>
+<tr>
+<td>击破比</td>
+<td>武将战绩筛选</td>
+<td>第 115 行</td>
+</tr>
+<tr>
+<td>击破排名</td>
+<td>武将战绩筛选</td>
+<td>第 115 行</td>
+</tr>
+<tr>
+<td>击破排行</td>
+<td>武将战绩视图</td>
+<td>第 137 行</td>
+</tr>
+<tr>
+<td>类型</td>
+<td>Choice</td>
+<td>第 180 行</td>
+</tr>
+<tr>
+<td>城市</td>
+<td>Text</td>
+<td>第 181 行</td>
+</tr>
+<tr>
+<td>武将甲</td>
+<td>Text</td>
+<td>第 182 行</td>
+</tr>
+<tr>
+<td>武将乙</td>
+<td>Text</td>
+<td>第 183 行</td>
+</tr>
+<tr>
+<td>生涯</td>
+<td>Text</td>
+<td>第 184 行</td>
+</tr>
+<tr>
+<td>镇压武将</td>
+<td>Text</td>
+<td>第 208 行</td>
+</tr>
+<tr>
+<td>辅佐部队</td>
+<td>Text</td>
+<td>第 209 行</td>
+</tr>
+<tr>
+<td>原势力</td>
+<td>Text</td>
+<td>第 210 行</td>
+</tr>
+<tr>
+<td>新势力</td>
+<td>Text</td>
+<td>第 211 行</td>
+</tr>
+<tr>
+<td>抓获武将</td>
+<td>Text</td>
+<td>第 212 行</td>
+</tr>
+<tr>
+<td>当前所属势力</td>
+<td>Text</td>
+<td>第 236 行</td>
+</tr>
+<tr>
+<td>换手次数</td>
+<td>NumberRange</td>
+<td>第 237 行</td>
+</tr>
+<tr>
+<td>势力变化链</td>
+<td>Text</td>
+<td>第 238 行</td>
+</tr>
+<tr>
+<td>城市/关隘</td>
+<td>Text</td>
+<td>第 267 行</td>
+</tr>
+<tr>
+<td>受到兵力</td>
+<td>NumberRange</td>
+<td>第 268 行</td>
+</tr>
+<tr>
+<td>受到耐久</td>
+<td>NumberRange</td>
+<td>第 269 行</td>
+</tr>
+<tr>
+<td>造成伤害</td>
+<td>NumberRange</td>
+<td>第 270 行</td>
+</tr>
+<tr>
+<td>受伤次数</td>
+<td>NumberRange</td>
+<td>第 271 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationrosterrostereditdialogcs">src/Presentation/Roster/RosterEditDialog.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>保存到文件</td>
+<td>CreateButton</td>
+<td>第 38 行</td>
+</tr>
+<tr>
+<td>还原表单</td>
+<td>CreateButton</td>
+<td>第 40 行</td>
+</tr>
+<tr>
+<td>还原通用设置</td>
+<td>CreateButton</td>
+<td>第 45 行</td>
+</tr>
+<tr>
+<td>基本</td>
+<td>Section</td>
+<td>第 69 行</td>
+</tr>
+<tr>
+<td>姓名与人物</td>
+<td>Group</td>
+<td>第 70 行</td>
+</tr>
+<tr>
+<td>姓</td>
+<td>TextField</td>
+<td>第 73 行</td>
+</tr>
+<tr>
+<td>名</td>
+<td>TextField</td>
+<td>第 74 行</td>
+</tr>
+<tr>
+<td>字</td>
+<td>TextField</td>
+<td>第 75 行</td>
+</tr>
+<tr>
+<td>性别</td>
+<td>ChoiceInput</td>
+<td>第 77 行</td>
+</tr>
+<tr>
+<td>能力</td>
+<td>Group</td>
+<td>第 79 行</td>
+</tr>
+<tr>
+<td>个性</td>
+<td>Group</td>
+<td>第 81 行</td>
+</tr>
+<tr>
+<td>个性</td>
+<td>SlotFields</td>
+<td>第 82 行</td>
+</tr>
+<tr>
+<td>主义与政策</td>
+<td>Group</td>
+<td>第 84 行</td>
+</tr>
+<tr>
+<td>主义</td>
+<td>ChoiceInput</td>
+<td>第 85 行</td>
+</tr>
+<tr>
+<td>政策</td>
+<td>ChoiceInput</td>
+<td>第 86 行</td>
+</tr>
+<tr>
+<td>施政等级</td>
+<td>NumericField</td>
+<td>第 87 行</td>
+</tr>
+<tr>
+<td>战法</td>
+<td>Group</td>
+<td>第 88 行</td>
+</tr>
+<tr>
+<td>战法</td>
+<td>SlotFields</td>
+<td>第 90 行</td>
+</tr>
+<tr>
+<td>阵型</td>
+<td>Group</td>
+<td>第 91 行</td>
+</tr>
+<tr>
+<td>个人</td>
+<td>Section</td>
+<td>第 97 行</td>
+</tr>
+<tr>
+<td>生平与相性</td>
+<td>Group</td>
+<td>第 98 行</td>
+</tr>
+<tr>
+<td>头像资源 ID</td>
+<td>NumericField</td>
+<td>第 99 行</td>
+</tr>
+<tr>
+<td>相性</td>
+<td>NumericField</td>
+<td>第 100 行</td>
+</tr>
+<tr>
+<td>生年</td>
+<td>NumericField</td>
+<td>第 101 行</td>
+</tr>
+<tr>
+<td>卒年</td>
+<td>NumericField</td>
+<td>第 102 行</td>
+</tr>
+<tr>
+<td>登场年</td>
+<td>NumericField</td>
+<td>第 103 行</td>
+</tr>
+<tr>
+<td>人物关系</td>
+<td>Group</td>
+<td>第 104 行</td>
+</tr>
+<tr>
+<td>父亲</td>
+<td>ChoiceInput</td>
+<td>第 105 行</td>
+</tr>
+<tr>
+<td>母亲</td>
+<td>ChoiceInput</td>
+<td>第 106 行</td>
+</tr>
+<tr>
+<td>配偶</td>
+<td>ChoiceInput</td>
+<td>第 107 行</td>
+</tr>
+<tr>
+<td>亲爱武将</td>
+<td>RelationGroup</td>
+<td>第 108 行</td>
+</tr>
+<tr>
+<td>厌恶武将</td>
+<td>RelationGroup</td>
+<td>第 109 行</td>
+</tr>
+<tr>
+<td>内心</td>
+<td>Group</td>
+<td>第 111 行</td>
+</tr>
+<tr>
+<td>家族关系</td>
+<td>Group</td>
+<td>第 130 行</td>
+</tr>
+<tr>
+<td>家族／血缘组</td>
+<td>NumericField</td>
+<td>第 131 行</td>
+</tr>
+<tr>
+<td>结义组编号</td>
+<td>NumericField</td>
+<td>第 132 行</td>
+</tr>
+<tr>
+<td>列传</td>
+<td>Group</td>
+<td>第 138 行</td>
+</tr>
+<tr>
+<td>列传</td>
+<td>TextField</td>
+<td>第 139 行</td>
+</tr>
+<tr>
+<td>家族与导入设置</td>
+<td>Group</td>
+<td>第 140 行</td>
+</tr>
+<tr>
+<td>导入相性参考</td>
+<td>ChoiceInput</td>
+<td>第 143 行</td>
+</tr>
+<tr>
+<td>记录格式版本</td>
+<td>NumericField</td>
+<td>第 145 行</td>
+</tr>
+<tr>
+<td>剧本身份</td>
+<td>Group</td>
+<td>第 149 行</td>
+</tr>
+<tr>
+<td>家族组</td>
+<td>NumericField</td>
+<td>第 150 行</td>
+</tr>
+<tr>
+<td>身份码</td>
+<td>NumericField</td>
+<td>第 152 行</td>
+</tr>
+<tr>
+<td>所属势力 ID</td>
+<td>NumericField</td>
+<td>第 153 行</td>
+</tr>
+<tr>
+<td>所在城市 ID</td>
+<td>NumericField</td>
+<td>第 154 行</td>
+</tr>
+<tr>
+<td>官职 ID</td>
+<td>NumericField</td>
+<td>第 155 行</td>
+</tr>
+<tr>
+<td>忠诚字段</td>
+<td>NumericField</td>
+<td>第 156 行</td>
+</tr>
+<tr>
+<td>拼音名</td>
+<td>TextField</td>
+<td>第 157 行</td>
+</tr>
+<tr>
+<td>人物类型</td>
+<td>ChoiceInput</td>
+<td>第 226 行</td>
+</tr>
+<tr>
+<td>1–5 对应 -20、-10、0、+10、+20</td>
+<td>ToolTip</td>
+<td>第 400 行</td>
+</tr>
+<tr>
+<td>保存固定内心</td>
+<td>Content</td>
+<td>第 416 行</td>
+</tr>
+<tr>
+<td>进入游戏后由固定内心功能读取</td>
+<td>ToolTip</td>
+<td>第 417 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationrosterrosterpersonalitygridcs">src/Presentation/Roster/RosterPersonalityGrid.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>编号</td>
+<td>Header</td>
+<td>第 94 行</td>
+</tr>
+<tr>
+<td>撤回新建个性</td>
+<td>Content</td>
+<td>第 259 行</td>
+</tr>
+<tr>
+<td>删除选中个性</td>
+<td>Content</td>
+<td>第 260 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcmodulesrosterrosterlayoutscs">src/Modules/Roster/RosterLayouts.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>姓</td>
+<td>Field</td>
+<td>第 55 行</td>
+</tr>
+<tr>
+<td>名</td>
+<td>Field</td>
+<td>第 56 行</td>
+</tr>
+<tr>
+<td>字</td>
+<td>Field</td>
+<td>第 57 行</td>
+</tr>
+<tr>
+<td>性别</td>
+<td>Field</td>
+<td>第 58 行</td>
+</tr>
+<tr>
+<td>人物类型</td>
+<td>Field</td>
+<td>第 59 行</td>
+</tr>
+<tr>
+<td>个性</td>
+<td>Field</td>
+<td>第 65 行</td>
+</tr>
+<tr>
+<td>主义</td>
+<td>Field</td>
+<td>第 66 行</td>
+</tr>
+<tr>
+<td>政策</td>
+<td>Field</td>
+<td>第 67 行</td>
+</tr>
+<tr>
+<td>施政等级</td>
+<td>Field</td>
+<td>第 68 行</td>
+</tr>
+<tr>
+<td>战法</td>
+<td>Field</td>
+<td>第 69 行</td>
+</tr>
+<tr>
+<td>阵型</td>
+<td>Field</td>
+<td>第 70 行</td>
+</tr>
+<tr>
+<td>头像资源 ID</td>
+<td>Field</td>
+<td>第 75 行</td>
+</tr>
+<tr>
+<td>相性</td>
+<td>Field</td>
+<td>第 76 行</td>
+</tr>
+<tr>
+<td>生年</td>
+<td>Field</td>
+<td>第 77 行</td>
+</tr>
+<tr>
+<td>卒年</td>
+<td>Field</td>
+<td>第 78 行</td>
+</tr>
+<tr>
+<td>结义组编号</td>
+<td>Field</td>
+<td>第 85 行</td>
+</tr>
+<tr>
+<td>列传</td>
+<td>Field</td>
+<td>第 92 行</td>
+</tr>
+<tr>
+<td>家族／血缘组</td>
+<td>Field</td>
+<td>第 93 行</td>
+</tr>
+<tr>
+<td>导入相性参考</td>
+<td>Field</td>
+<td>第 94 行</td>
+</tr>
+<tr>
+<td>记录格式版本</td>
+<td>Field</td>
+<td>第 95 行</td>
+</tr>
+<tr>
+<td>类型派生</td>
+<td>Field</td>
+<td>第 99 行</td>
+</tr>
+<tr>
+<td>登场年</td>
+<td>Field</td>
+<td>第 100 行</td>
+</tr>
+<tr>
+<td>内心</td>
+<td>Field</td>
+<td>第 101 行</td>
+</tr>
+<tr>
+<td>家族组</td>
+<td>Field</td>
+<td>第 102 行</td>
+</tr>
+<tr>
+<td>身份码</td>
+<td>Field</td>
+<td>第 103 行</td>
+</tr>
+<tr>
+<td>所属势力 ID</td>
+<td>Field</td>
+<td>第 104 行</td>
+</tr>
+<tr>
+<td>所在城市 ID</td>
+<td>Field</td>
+<td>第 105 行</td>
+</tr>
+<tr>
+<td>官职 ID</td>
+<td>Field</td>
+<td>第 106 行</td>
+</tr>
+<tr>
+<td>忠诚字段</td>
+<td>Field</td>
+<td>第 107 行</td>
+</tr>
+<tr>
+<td>拼音名</td>
+<td>Field</td>
+<td>第 108 行</td>
+</tr>
+<tr>
+<td>名称</td>
+<td>new</td>
+<td>第 166 行</td>
+</tr>
+<tr>
+<td>触发条件 1</td>
+<td>new</td>
+<td>第 167 行</td>
+</tr>
+<tr>
+<td>触发条件 2</td>
+<td>new</td>
+<td>第 168 行</td>
+</tr>
+<tr>
+<td>条件参数</td>
+<td>new</td>
+<td>第 170 行</td>
+</tr>
+<tr>
+<td>效果 1</td>
+<td>new</td>
+<td>第 172 行</td>
+</tr>
+<tr>
+<td>数值 1</td>
+<td>new</td>
+<td>第 172 行</td>
+</tr>
+<tr>
+<td>效果 2</td>
+<td>new</td>
+<td>第 173 行</td>
+</tr>
+<tr>
+<td>数值 2</td>
+<td>new</td>
+<td>第 173 行</td>
+</tr>
+<tr>
+<td>类型</td>
+<td>new</td>
+<td>第 175 行</td>
+</tr>
+<tr>
+<td>条件 1 扩展</td>
+<td>new</td>
+<td>第 176 行</td>
+</tr>
+<tr>
+<td>条件 2 扩展</td>
+<td>new</td>
+<td>第 185 行</td>
+</tr>
+<tr>
+<td>适用标志</td>
+<td>new</td>
+<td>第 186 行</td>
+</tr>
+<tr>
+<td>说明</td>
+<td>new</td>
+<td>第 189 行</td>
+</tr>
+<tr>
+<td>条件 2 扩展（只读）</td>
+<td>new</td>
+<td>第 191 行</td>
+</tr>
+<tr>
+<td>拼音</td>
+<td>new</td>
+<td>第 193 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcmodulessettingsrulessettingsguardcs">src/Modules/Settings/Rules/SettingsGuard.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>薄战纵猎</td>
+<td>E1</td>
+<td>战斗，第 7 行</td>
+</tr>
+<tr>
+<td>突骑训射</td>
+<td>E2</td>
+<td>战斗，第 7 行</td>
+</tr>
+<tr>
+<td>试射比弩</td>
+<td>E3</td>
+<td>战斗，第 7 行</td>
+</tr>
+<tr>
+<td>禁卫统御</td>
+<td>E4</td>
+<td>战斗，第 7 行</td>
+</tr>
+<tr>
+<td>傅籍谪戍</td>
+<td>E5</td>
+<td>战斗，第 8 行</td>
+</tr>
+<tr>
+<td>持戈向边</td>
+<td>E6</td>
+<td>战斗，第 8 行</td>
+</tr>
+<tr>
+<td>宿卫亲军</td>
+<td>E7</td>
+<td>战斗，第 8 行</td>
+</tr>
+<tr>
+<td>军械统制</td>
+<td>E8</td>
+<td>战斗，第 8 行</td>
+</tr>
+<tr>
+<td>舟师伐渡</td>
+<td>E9</td>
+<td>支援，第 9 行</td>
+</tr>
+<tr>
+<td>演武治军</td>
+<td>E10</td>
+<td>支援，第 9 行</td>
+</tr>
+<tr>
+<td>屯田渠犁</td>
+<td>E11</td>
+<td>支援，第 9 行</td>
+</tr>
+<tr>
+<td>均输筑仓</td>
+<td>E12</td>
+<td>支援，第 9 行</td>
+</tr>
+<tr>
+<td>土木工法</td>
+<td>E13</td>
+<td>支援，第 9 行</td>
+</tr>
+<tr>
+<td>舟车创制</td>
+<td>E14</td>
+<td>支援，第 9 行</td>
+</tr>
+<tr>
+<td>猛火制法</td>
+<td>E19</td>
+<td>谋略，第 10 行</td>
+</tr>
+<tr>
+<td>城防制备</td>
+<td>E20</td>
+<td>谋略，第 10 行</td>
+</tr>
+<tr>
+<td>画疆墨守</td>
+<td>E21</td>
+<td>谋略，第 10 行</td>
+</tr>
+<tr>
+<td>烽火连劫</td>
+<td>E22</td>
+<td>谋略，第 10 行</td>
+</tr>
+<tr>
+<td>纵横捭阖</td>
+<td>E23</td>
+<td>谋略，第 10 行</td>
+</tr>
+<tr>
+<td>依山据险</td>
+<td>E24</td>
+<td>谋略，第 10 行</td>
+</tr>
+<tr>
+<td>募兵军制</td>
+<td>E28</td>
+<td>内政，第 11 行</td>
+</tr>
+<tr>
+<td>休养生息</td>
+<td>E29</td>
+<td>内政，第 11 行</td>
+</tr>
+<tr>
+<td>宵禁律令</td>
+<td>E30</td>
+<td>内政，第 11 行</td>
+</tr>
+<tr>
+<td>材士练兵</td>
+<td>E31</td>
+<td>内政，第 11 行</td>
+</tr>
+<tr>
+<td>瓮城筑法</td>
+<td>E32</td>
+<td>内政，第 11 行</td>
+</tr>
+<tr>
+<td>王政律令</td>
+<td>E37</td>
+<td>人事，第 12 行</td>
+</tr>
+<tr>
+<td>政简刑清</td>
+<td>E38</td>
+<td>人事，第 12 行</td>
+</tr>
+<tr>
+<td>守时力民</td>
+<td>E39</td>
+<td>人事，第 12 行</td>
+</tr>
+<tr>
+<td>生聚教训</td>
+<td>E40</td>
+<td>人事，第 12 行</td>
+</tr>
+<tr>
+<td>本草医道</td>
+<td>E41</td>
+<td>人事，第 12 行</td>
+</tr>
+<tr>
+<td>一夜良城</td>
+<td>E42</td>
+<td>人事，第 12 行</td>
+</tr>
+<tr>
+<td>幕府协同</td>
+<td>E43</td>
+<td>人事，第 12 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationrosterrosterpagecs">src/Presentation/Roster/RosterPage.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>清除全部固定内心</td>
+<td>CreateButton</td>
+<td>第 91 行</td>
+</tr>
+<tr>
+<td>清除当前账号自建武将档中的固定内心。</td>
+<td>ToolTip</td>
+<td>第 92 行</td>
+</tr>
+<tr>
+<td>按名称或编号搜索</td>
+<td>ToolTip</td>
+<td>第 98 行</td>
+</tr>
+<tr>
+<td>删除选中个性</td>
+<td>CreateButton</td>
+<td>第 110 行</td>
+</tr>
+<tr>
+<td>撤销删除</td>
+<td>CreateButton</td>
+<td>第 111 行</td>
+</tr>
+<tr>
+<td>删除选中武将</td>
+<td>CreateButton</td>
+<td>第 115 行</td>
+</tr>
+<tr>
+<td>选择游戏根目录</td>
+<td>CreateButton</td>
+<td>第 149 行</td>
+</tr>
+<tr>
+<td>选择剧本（编号、名称和文件名）</td>
+<td>ToolTip</td>
+<td>第 152 行</td>
+</tr>
+<tr>
+<td>手动配置</td>
+<td>Content</td>
+<td>第 158 行</td>
+</tr>
+<tr>
+<td>重新载入</td>
+<td>CreateButton</td>
+<td>第 176 行</td>
+</tr>
+<tr>
+<td>保存到文件</td>
+<td>CreateButton</td>
+<td>第 240 行</td>
+</tr>
+<tr>
+<td>还原改动</td>
+<td>CreateButton</td>
+<td>第 241 行</td>
+</tr>
+<tr>
+<td>选择按武将名或头像资源编号命名的 PNG/JPG 图库</td>
+<td>Title</td>
+<td>第 293 行</td>
+</tr>
+<tr>
+<td>在独立文件夹保存 V 大兼容副本</td>
+<td>Title</td>
+<td>第 344 行</td>
+</tr>
+<tr>
+<td>选择包含 0010_SC 和 Profile 的曲海游戏根目录</td>
+<td>Title</td>
+<td>第 380 行</td>
+</tr>
+<tr>
+<td>选择共享剧本</td>
+<td>Title</td>
+<td>第 389 行</td>
+</tr>
+<tr>
+<td>选择武将所在剧本</td>
+<td>Title</td>
+<td>第 398 行</td>
+</tr>
+<tr>
+<td>正在预读剧本名称…</td>
+<td>ToolTip</td>
+<td>第 472 行</td>
+</tr>
+<tr>
+<td>选择游戏账号的 Saves 文件夹</td>
+<td>Title</td>
+<td>第 491 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationrosterrosterpageselectioncs">src/Presentation/Roster/RosterPage.Selection.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>保存到文件</td>
+<td>CreateButton</td>
+<td>第 390 行</td>
+</tr>
+<tr>
+<td>撤销删除</td>
+<td>CreateButton</td>
+<td>第 392 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationrosterrosterrelationspickercs">src/Presentation/Roster/RosterRelationsPicker.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>确定</td>
+<td>CreateButton</td>
+<td>第 50 行</td>
+</tr>
+<tr>
+<td>取消</td>
+<td>CreateButton</td>
+<td>第 53 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationliveliveofficerpagecs">src/Presentation/Live/LiveOfficerPage.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>应用到当前战局</td>
+<td>MakeButton</td>
+<td>第 85 行</td>
+</tr>
+<tr>
+<td>重新读取武将</td>
+<td>MakeButton</td>
+<td>第 86 行</td>
+</tr>
+<tr>
+<td>安排登场／归属</td>
+<td>MakeButton</td>
+<td>第 93 行</td>
+</tr>
+<tr>
+<td>刷新进程</td>
+<td>CreateButton</td>
+<td>第 122 行</td>
+</tr>
+<tr>
+<td>读取战局</td>
+<td>MakeButton</td>
+<td>第 123 行</td>
+</tr>
+<tr>
+<td>武将</td>
+<td>CreateButton</td>
+<td>第 124 行</td>
+</tr>
+<tr>
+<td>战局数据表</td>
+<td>CreateButton</td>
+<td>第 125 行</td>
+</tr>
+<tr>
+<td>按姓名、编号或城市搜索</td>
+<td>ToolTip</td>
+<td>第 150 行</td>
+</tr>
+<tr>
+<td>载入／生成内心</td>
+<td>CreateButton</td>
+<td>第 380 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationliveentertainmentpagecs">src/Presentation/Live/EntertainmentPage.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>人物全随机</td>
+<td>Section</td>
+<td>第 58 行</td>
+</tr>
+<tr>
+<td>人物关系</td>
+<td>Section</td>
+<td>第 59 行</td>
+</tr>
+<tr>
+<td>因果与复仇</td>
+<td>Section</td>
+<td>第 60 行</td>
+</tr>
+<tr>
+<td>编号</td>
+<td>DataGridTextColumn</td>
+<td>第 125 行</td>
+</tr>
+<tr>
+<td>武将</td>
+<td>DataGridTextColumn</td>
+<td>第 126 行</td>
+</tr>
+<tr>
+<td>所在位置</td>
+<td>DataGridTextColumn</td>
+<td>第 127 行</td>
+</tr>
+<tr>
+<td>状态</td>
+<td>DataGridTextColumn</td>
+<td>第 128 行</td>
+</tr>
+<tr>
+<td>被亲爱人数</td>
+<td>DataGridTextColumn</td>
+<td>第 129 行</td>
+</tr>
+<tr>
+<td>被谁亲爱（完整名单）</td>
+<td>DataGridTextColumn</td>
+<td>第 130 行</td>
+</tr>
+<tr>
+<td>被厌恶人数</td>
+<td>DataGridTextColumn</td>
+<td>第 131 行</td>
+</tr>
+<tr>
+<td>被谁厌恶（完整名单）</td>
+<td>DataGridTextColumn</td>
+<td>第 132 行</td>
+</tr>
+<tr>
+<td>随机补满亲爱和厌恶</td>
+<td>Content</td>
+<td>第 144 行</td>
+</tr>
+<tr>
+<td>读取当前关系表</td>
+<td>Content</td>
+<td>第 145 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationliveentertainmentpagerandomcs">src/Presentation/Live/EntertainmentPage.Random.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>高级</td>
+<td>Content</td>
+<td>第 65 行</td>
+</tr>
+<tr>
+<td>下限</td>
+<td>TextBox</td>
+<td>第 96 行</td>
+</tr>
+<tr>
+<td>上限</td>
+<td>TextBox</td>
+<td>第 97 行</td>
+</tr>
+<tr>
+<td>浮动幅度</td>
+<td>TextBox</td>
+<td>第 98 行</td>
+</tr>
+<tr>
+<td>浮动下限</td>
+<td>TextBox</td>
+<td>第 99 行</td>
+</tr>
+<tr>
+<td>浮动上限</td>
+<td>TextBox</td>
+<td>第 100 行</td>
+</tr>
+<tr>
+<td>历史武将</td>
+<td>Choice</td>
+<td>第 144 行</td>
+</tr>
+<tr>
+<td>自建武将</td>
+<td>Choice</td>
+<td>第 145 行</td>
+</tr>
+<tr>
+<td>排除</td>
+<td>Header</td>
+<td>第 256 行</td>
+</tr>
+<tr>
+<td>编号</td>
+<td>GridViewColumn</td>
+<td>第 270 行</td>
+</tr>
+<tr>
+<td>姓名</td>
+<td>GridViewColumn</td>
+<td>第 271 行</td>
+</tr>
+<tr>
+<td>类别</td>
+<td>GridViewColumn</td>
+<td>第 272 行</td>
+</tr>
+<tr>
+<td>状态</td>
+<td>GridViewColumn</td>
+<td>第 273 行</td>
+</tr>
+<tr>
+<td>所在位置</td>
+<td>GridViewColumn</td>
+<td>第 274 行</td>
+</tr>
+<tr>
+<td>排除武将</td>
+<td>Content</td>
+<td>第 344 行</td>
+</tr>
+<tr>
+<td>重新读取</td>
+<td>Content</td>
+<td>第 345 行</td>
+</tr>
+<tr>
+<td>清空排除</td>
+<td>Content</td>
+<td>第 346 行</td>
+</tr>
+<tr>
+<td>按编号或姓名搜索排除名单</td>
+<td>TextBox</td>
+<td>第 366 行</td>
+</tr>
+<tr>
+<td>能力</td>
+<td>CheckBox</td>
+<td>第 383 行</td>
+</tr>
+<tr>
+<td>原值浮动</td>
+<td>ComboBox</td>
+<td>第 383 行</td>
+</tr>
+<tr>
+<td>全随机</td>
+<td>ComboBox</td>
+<td>第 383 行</td>
+</tr>
+<tr>
+<td>政策与主义</td>
+<td>CheckBox</td>
+<td>第 384 行</td>
+</tr>
+<tr>
+<td>个性</td>
+<td>CheckBox</td>
+<td>第 385 行</td>
+</tr>
+<tr>
+<td>保持颜色</td>
+<td>ComboBox</td>
+<td>第 385 行</td>
+</tr>
+<tr>
+<td>保持数量</td>
+<td>ComboBox</td>
+<td>第 385 行</td>
+</tr>
+<tr>
+<td>自定数量</td>
+<td>ComboBox</td>
+<td>第 385 行</td>
+</tr>
+<tr>
+<td>战法</td>
+<td>CheckBox</td>
+<td>第 386 行</td>
+</tr>
+<tr>
+<td>阵型</td>
+<td>CheckBox</td>
+<td>第 387 行</td>
+</tr>
+<tr>
+<td>内心</td>
+<td>CheckBox</td>
+<td>第 388 行</td>
+</tr>
+<tr>
+<td>政策</td>
+<td>Choice</td>
+<td>第 389 行</td>
+</tr>
+<tr>
+<td>主义</td>
+<td>Choice</td>
+<td>第 390 行</td>
+</tr>
+<tr>
+<td>施政等级</td>
+<td>Choice</td>
+<td>第 391 行</td>
+</tr>
+<tr>
+<td>物资偏好</td>
+<td>Choice</td>
+<td>第 398 行</td>
+</tr>
+<tr>
+<td>开始随机</td>
+<td>Content</td>
+<td>第 426 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationliveentertainmentpagekarmacs">src/Presentation/Live/EntertainmentPage.Karma.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>启用因果与复仇</td>
+<td>Choice</td>
+<td>第 21 行</td>
+</tr>
+<tr>
+<td>并肩作战</td>
+<td>Choice</td>
+<td>第 22 行</td>
+</tr>
+<tr>
+<td>击破结仇</td>
+<td>Choice</td>
+<td>第 23 行</td>
+</tr>
+<tr>
+<td>助攻结怨</td>
+<td>Choice</td>
+<td>第 24 行</td>
+</tr>
+<tr>
+<td>为友复仇</td>
+<td>Choice</td>
+<td>第 25 行</td>
+</tr>
+<tr>
+<td>关系反转</td>
+<td>Choice</td>
+<td>第 26 行</td>
+</tr>
+<tr>
+<td>动态替换</td>
+<td>Choice</td>
+<td>第 27 行</td>
+</tr>
+<tr>
+<td>自然消退</td>
+<td>Choice</td>
+<td>第 28 行</td>
+</tr>
+<tr>
+<td>满值允许替换</td>
+<td>Choice</td>
+<td>第 29 行</td>
+</tr>
+<tr>
+<td>死亡释放动态位置</td>
+<td>Choice</td>
+<td>第 30 行</td>
+</tr>
+<tr>
+<td>暂停</td>
+<td>KarmaButton</td>
+<td>第 75 行</td>
+</tr>
+<tr>
+<td>高级</td>
+<td>KarmaButton</td>
+<td>第 77 行</td>
+</tr>
+<tr>
+<td>另立起点</td>
+<td>KarmaButton</td>
+<td>第 84 行</td>
+</tr>
+<tr>
+<td>仇敌交战微调</td>
+<td>Choice</td>
+<td>第 352 行</td>
+</tr>
+<tr>
+<td>分值预设</td>
+<td>ComboBox</td>
+<td>第 357 行</td>
+</tr>
+<tr>
+<td>应用设置</td>
+<td>KarmaButton</td>
+<td>第 366 行</td>
+</tr>
+<tr>
+<td>恢复推荐值</td>
+<td>KarmaButton</td>
+<td>第 367 行</td>
+</tr>
+<tr>
+<td>还原</td>
+<td>KarmaButton</td>
+<td>第 374 行</td>
+</tr>
+<tr>
+<td>原有关系</td>
+<td>Choice</td>
+<td>第 397 行</td>
+</tr>
+<tr>
+<td>人物恩怨</td>
+<td>TabButton</td>
+<td>第 408 行</td>
+</tr>
+<tr>
+<td>搭档榜</td>
+<td>TabButton</td>
+<td>第 409 行</td>
+</tr>
+<tr>
+<td>宿敌榜</td>
+<td>TabButton</td>
+<td>第 410 行</td>
+</tr>
+<tr>
+<td>关系动态</td>
+<td>TabButton</td>
+<td>第 411 行</td>
+</tr>
+<tr>
+<td>主将</td>
+<td>DataGridTextColumn</td>
+<td>第 434 行</td>
+</tr>
+<tr>
+<td>主将势力</td>
+<td>DataGridTextColumn</td>
+<td>第 435 行</td>
+</tr>
+<tr>
+<td>对方</td>
+<td>DataGridTextColumn</td>
+<td>第 436 行</td>
+</tr>
+<tr>
+<td>对方势力</td>
+<td>DataGridTextColumn</td>
+<td>第 437 行</td>
+</tr>
+<tr>
+<td>详情</td>
+<td>DataGridTextColumn</td>
+<td>第 438 行</td>
+</tr>
+<tr>
+<td>状态</td>
+<td>DataGridTextColumn</td>
+<td>第 439 行</td>
+</tr>
+<tr>
+<td>时间</td>
+<td>DataGridTextColumn</td>
+<td>第 440 行</td>
+</tr>
+<tr>
+<td>刷新</td>
+<td>KarmaButton</td>
+<td>第 448 行</td>
+</tr>
+<tr>
+<td>收起查询</td>
+<td>KarmaButton</td>
+<td>第 449 行</td>
+</tr>
+<tr>
+<td>锁定 / 解锁</td>
+<td>KarmaButton</td>
+<td>第 454 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcmodulesliveruleskarmasettingscs">src/Modules/Live/Rules/KarmaSettings.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>被击破</td>
+<td>TextBox · 恩怨</td>
+<td>第 26 行</td>
+</tr>
+<tr>
+<td>被助攻</td>
+<td>TextBox · 恩怨</td>
+<td>第 27 行</td>
+</tr>
+<tr>
+<td>第二败额外</td>
+<td>TextBox · 恩怨</td>
+<td>第 28 行</td>
+</tr>
+<tr>
+<td>第三败起额外</td>
+<td>TextBox · 恩怨</td>
+<td>第 29 行</td>
+</tr>
+<tr>
+<td>单挑落败</td>
+<td>TextBox · 交锋</td>
+<td>第 30 行</td>
+</tr>
+<tr>
+<td>被俘</td>
+<td>TextBox · 交锋</td>
+<td>第 31 行</td>
+</tr>
+<tr>
+<td>再输单挑</td>
+<td>TextBox · 交锋</td>
+<td>第 32 行</td>
+</tr>
+<tr>
+<td>再遭抓捕</td>
+<td>TextBox · 交锋</td>
+<td>第 33 行</td>
+</tr>
+<tr>
+<td>再次被助攻</td>
+<td>TextBox · 交锋</td>
+<td>第 34 行</td>
+</tr>
+<tr>
+<td>围攻击破</td>
+<td>TextBox · 交锋</td>
+<td>第 35 行</td>
+</tr>
+<tr>
+<td>首次互败</td>
+<td>TextBox · 交锋</td>
+<td>第 36 行</td>
+</tr>
+<tr>
+<td>复仇失败</td>
+<td>TextBox · 交锋</td>
+<td>第 37 行</td>
+</tr>
+<tr>
+<td>搭档反目</td>
+<td>TextBox · 交锋</td>
+<td>第 38 行</td>
+</tr>
+<tr>
+<td>亲友单挑落败</td>
+<td>TextBox · 牵连</td>
+<td>第 39 行</td>
+</tr>
+<tr>
+<td>亲友被俘</td>
+<td>TextBox · 牵连</td>
+<td>第 40 行</td>
+</tr>
+<tr>
+<td>亲友被杀</td>
+<td>TextBox · 牵连</td>
+<td>第 41 行</td>
+</tr>
+<tr>
+<td>战友被杀</td>
+<td>TextBox · 牵连</td>
+<td>第 42 行</td>
+</tr>
+<tr>
+<td>失城</td>
+<td>TextBox · 牵连</td>
+<td>第 43 行</td>
+</tr>
+<tr>
+<td>灭国</td>
+<td>TextBox · 牵连</td>
+<td>第 44 行</td>
+</tr>
+<tr>
+<td>部下自立</td>
+<td>TextBox · 牵连</td>
+<td>第 45 行</td>
+</tr>
+<tr>
+<td>自立为帝</td>
+<td>TextBox · 牵连</td>
+<td>第 46 行</td>
+</tr>
+<tr>
+<td>投奔后记仇</td>
+<td>TextBox · 牵连</td>
+<td>第 47 行</td>
+</tr>
+<tr>
+<td>产生厌恶</td>
+<td>TextBox · 恩怨</td>
+<td>第 49 行</td>
+</tr>
+<tr>
+<td>解除厌恶</td>
+<td>TextBox · 恩怨</td>
+<td>第 55 行</td>
+</tr>
+<tr>
+<td>击破减仇</td>
+<td>TextBox · 复仇</td>
+<td>第 56 行</td>
+</tr>
+<tr>
+<td>助攻减仇</td>
+<td>TextBox · 复仇</td>
+<td>第 57 行</td>
+</tr>
+<tr>
+<td>好友代偿</td>
+<td>TextBox · 复仇</td>
+<td>第 58 行</td>
+</tr>
+<tr>
+<td>好友连带</td>
+<td>TextBox · 复仇</td>
+<td>第 59 行</td>
+</tr>
+<tr>
+<td>参战连带</td>
+<td>TextBox · 复仇</td>
+<td>第 60 行</td>
+</tr>
+<tr>
+<td>战友连带</td>
+<td>TextBox · 复仇</td>
+<td>第 61 行</td>
+</tr>
+<tr>
+<td>代友复仇</td>
+<td>TextBox · 情义</td>
+<td>第 62 行</td>
+</tr>
+<tr>
+<td>连续配合</td>
+<td>TextBox · 同袍</td>
+<td>第 63 行</td>
+</tr>
+<tr>
+<td>久别再战</td>
+<td>TextBox · 同袍</td>
+<td>第 64 行</td>
+</tr>
+<tr>
+<td>助友雪耻</td>
+<td>TextBox · 同袍</td>
+<td>第 65 行</td>
+</tr>
+<tr>
+<td>同袍共患难</td>
+<td>TextBox · 同袍</td>
+<td>第 66 行</td>
+</tr>
+<tr>
+<td>单挑代友</td>
+<td>TextBox · 同袍</td>
+<td>第 67 行</td>
+</tr>
+<tr>
+<td>抓捕代友</td>
+<td>TextBox · 同袍</td>
+<td>第 68 行</td>
+</tr>
+<tr>
+<td>同旬再战</td>
+<td>TextBox · 协力</td>
+<td>第 69 行</td>
+</tr>
+<tr>
+<td>第五次配合</td>
+<td>TextBox · 协力</td>
+<td>第 70 行</td>
+</tr>
+<tr>
+<td>击破敌君</td>
+<td>TextBox · 协力</td>
+<td>第 71 行</td>
+</tr>
+<tr>
+<td>同仇敌忾</td>
+<td>TextBox · 协力</td>
+<td>第 72 行</td>
+</tr>
+<tr>
+<td>昔日敌手</td>
+<td>TextBox · 协力</td>
+<td>第 73 行</td>
+</tr>
+<tr>
+<td>攻城论功</td>
+<td>TextBox · 君臣</td>
+<td>第 74 行</td>
+</tr>
+<tr>
+<td>灭国论功</td>
+<td>TextBox · 君臣</td>
+<td>第 75 行</td>
+</tr>
+<tr>
+<td>在野入仕</td>
+<td>TextBox · 君臣</td>
+<td>第 76 行</td>
+</tr>
+<tr>
+<td>升任太守</td>
+<td>TextBox · 君臣</td>
+<td>第 77 行</td>
+</tr>
+<tr>
+<td>直接配合</td>
+<td>TextBox · 情义</td>
+<td>第 78 行</td>
+</tr>
+<tr>
+<td>同为助攻</td>
+<td>TextBox · 情义</td>
+<td>第 79 行</td>
+</tr>
+<tr>
+<td>首次互助</td>
+<td>TextBox · 情义</td>
+<td>第 80 行</td>
+</tr>
+<tr>
+<td>复仇配合额外</td>
+<td>TextBox · 情义</td>
+<td>第 81 行</td>
+</tr>
+<tr>
+<td>产生亲爱</td>
+<td>TextBox · 情义</td>
+<td>第 83 行</td>
+</tr>
+<tr>
+<td>解除亲爱</td>
+<td>TextBox · 情义</td>
+<td>第 89 行</td>
+</tr>
+<tr>
+<td>直接配合减仇</td>
+<td>TextBox · 反转</td>
+<td>第 90 行</td>
+</tr>
+<tr>
+<td>同为助攻减仇</td>
+<td>TextBox · 反转</td>
+<td>第 91 行</td>
+</tr>
+<tr>
+<td>击破旧友减情义</td>
+<td>TextBox · 反转</td>
+<td>第 92 行</td>
+</tr>
+<tr>
+<td>助攻旧友减情义</td>
+<td>TextBox · 反转</td>
+<td>第 93 行</td>
+</tr>
+<tr>
+<td>亲爱动态上限</td>
+<td>TextBox · 名单</td>
+<td>第 94 行</td>
+</tr>
+<tr>
+<td>厌恶动态上限</td>
+<td>TextBox · 名单</td>
+<td>第 95 行</td>
+</tr>
+<tr>
+<td>亲爱领先值</td>
+<td>TextBox · 名单</td>
+<td>第 96 行</td>
+</tr>
+<tr>
+<td>厌恶领先值</td>
+<td>TextBox · 名单</td>
+<td>第 97 行</td>
+</tr>
+<tr>
+<td>亲爱建立保护月</td>
+<td>TextBox · 名单</td>
+<td>第 98 行</td>
+</tr>
+<tr>
+<td>厌恶建立保护月</td>
+<td>TextBox · 名单</td>
+<td>第 99 行</td>
+</tr>
+<tr>
+<td>亲爱近期保护月</td>
+<td>TextBox · 名单</td>
+<td>第 100 行</td>
+</tr>
+<tr>
+<td>厌恶近期保护月</td>
+<td>TextBox · 名单</td>
+<td>第 101 行</td>
+</tr>
+<tr>
+<td>第 7–12 月</td>
+<td>TextBox · 消退</td>
+<td>第 102 行</td>
+</tr>
+<tr>
+<td>第 13–24 月</td>
+<td>TextBox · 消退</td>
+<td>第 103 行</td>
+</tr>
+<tr>
+<td>第 25 月起</td>
+<td>TextBox · 消退</td>
+<td>第 104 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationsettingspolicycapacitydialogcs">src/Presentation/Settings/PolicyCapacityDialog.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>施政格子数量</td>
+<td>Title</td>
+<td>第 19 行</td>
+</tr>
+<tr>
+<td>载入我的默认</td>
+<td>Button</td>
+<td>第 43 行</td>
+</tr>
+<tr>
+<td>保存为我的默认</td>
+<td>Button</td>
+<td>第 44 行</td>
+</tr>
+<tr>
+<td>恢复内置</td>
+<td>Button</td>
+<td>第 49 行</td>
+</tr>
+<tr>
+<td>保存配置</td>
+<td>Button</td>
+<td>第 50 行</td>
+</tr>
+<tr>
+<td>取消</td>
+<td>Button</td>
+<td>第 56 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationsettingspolicyweightswindowcs">src/Presentation/Settings/PolicyWeightsWindow.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>恢复默认</td>
+<td>Content</td>
+<td>第 34 行</td>
+</tr>
+<tr>
+<td>确定</td>
+<td>Content</td>
+<td>第 35 行</td>
+</tr>
+<tr>
+<td>取消</td>
+<td>Content</td>
+<td>第 36 行</td>
+</tr>
+<tr>
+<td>施政效果权重（0–100）</td>
+<td>Title</td>
+<td>第 74 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationsettingsfakenewscurvewindowcs">src/Presentation/Settings/FakeNewsCurveWindow.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>伪报成功率曲线</td>
+<td>Title</td>
+<td>第 23 行</td>
+</tr>
+<tr>
+<td>基础成功率，1～100%</td>
+<td>ToolTip</td>
+<td>第 34 行</td>
+</tr>
+<tr>
+<td>恢复默认</td>
+<td>Button</td>
+<td>第 54 行</td>
+</tr>
+<tr>
+<td>取消</td>
+<td>Button</td>
+<td>第 59 行</td>
+</tr>
+<tr>
+<td>使用此曲线</td>
+<td>Button</td>
+<td>第 60 行</td>
+</tr>
+</tbody>
+</table>
+<h2 id="srcpresentationshellupdatepromptcs">src/Presentation/Shell/UpdatePrompt.cs</h2>
+<table>
+<thead>
+<tr>
+<th>控件或字段</th>
+<th>标识或取值</th>
+<th>事件或说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></main></body></html>

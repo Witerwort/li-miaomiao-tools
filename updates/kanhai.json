@@ -1,10 +1,10 @@
 {
-  "version": "2.0.2",
-  "revision": 202612232055,
-  "url": "https://github.com/Witerwort/li-miaomiao-tools/releases/download/v2.0.2/kanhai-suite-2.0.2.zip",
-  "sha256": "8A82541A78AAE0C602214F61BFB9AA37A8C3211DB5C9AA23DEF1605448BC0AFA",
-  "size": 244068944,
-  "notes": "新增水友积分、曲海问答与事件转盘、模型接入，完善战绩文件管理和个性效果。升级前请备份工具目录、战绩库和存档。",
+  "version": "2.0.3",
+  "revision": 202612252046,
+  "url": "https://github.com/Witerwort/li-miaomiao-tools/releases/download/v2.0.3/kanhai-suite-2.0.3.zip",
+  "sha256": "70A100148DD78ADEE9A7434559894DCCE454FF1AD45F5EF2B4C644C6DA3078D8",
+  "size": 246153018,
+  "notes": "升级暖昼/墨夜双主题（默认跟随系统），重构四块分组侧栏与全局按钮规范，修复深色对比度与界面裁切。升级前请备份配置和战绩库。",
   "layout": "native",
   "requiredFiles": [
     "🌰看海工具.exe",
