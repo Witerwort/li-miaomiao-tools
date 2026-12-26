@@ -1,10 +1,10 @@
 {
-  "version": "2.0.3",
-  "revision": 202612252046,
-  "url": "https://github.com/Witerwort/li-miaomiao-tools/releases/download/v2.0.3/kanhai-suite-2.0.3.zip",
-  "sha256": "70A100148DD78ADEE9A7434559894DCCE454FF1AD45F5EF2B4C644C6DA3078D8",
-  "size": 246153018,
-  "notes": "升级暖昼/墨夜双主题（默认跟随系统），重构四块分组侧栏与全局按钮规范，修复深色对比度与界面裁切。升级前请备份配置和战绩库。",
+  "version": "2.0.4",
+  "revision": 202612260907,
+  "url": "https://github.com/Witerwort/li-miaomiao-tools/releases/download/v2.0.4/kanhai-suite-2.0.4.zip",
+  "sha256": "9FD0B621A841A139BFA60EE2E3037947ACF2344C774EE7A39BC82E6877E71B99",
+  "size": 246278516,
+  "notes": "新增 AI 解说和语音配置，改进人物全随机。升级前请备份配置和战绩库。",
   "layout": "native",
   "requiredFiles": [
     "🌰看海工具.exe",
@@ -31,7 +31,8 @@
     "features/records/main_app_config.json",
     "features/records/capture-probe-verified.sha256",
     "features/records/_internal/main_app_config.json",
-    "features/bili/settings.json"
+    "features/bili/settings.json",
+    "features/commentary/settings.json"
   ],
   "minVersion": "1.2.0",
   "bridgeCompatFiles": [],
