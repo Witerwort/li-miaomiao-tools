@@ -1,10 +1,10 @@
 {
-  "version": "2.0.4",
-  "revision": 202612260907,
-  "url": "https://github.com/Witerwort/li-miaomiao-tools/releases/download/v2.0.4/kanhai-suite-2.0.4.zip",
-  "sha256": "9FD0B621A841A139BFA60EE2E3037947ACF2344C774EE7A39BC82E6877E71B99",
-  "size": 246278516,
-  "notes": "新增 AI 解说和语音配置，改进人物全随机。升级前请备份配置和战绩库。",
+  "version": "2.0.5",
+  "revision": 202612281525,
+  "url": "https://github.com/Witerwort/li-miaomiao-tools/releases/download/v2.0.5/kanhai-suite-2.0.5.zip",
+  "sha256": "B9AA60103380EAFDF0F937C7F3561F7CE2D400C8C6322106DE6406EA61E2D8F2",
+  "size": 259530474,
+  "notes": "新增地图工作台、军团叛乱、阵亡重生与看海助手，更新随机换城。升级前请备份配置和战绩库。",
   "layout": "native",
   "requiredFiles": [
     "🌰看海工具.exe",
@@ -17,7 +17,8 @@
     "fonts/FOT-KsoTouryu大字.otf",
     "fonts/FOT-KsoTouryu小字.otf",
     "fonts/STXINGKA.TTF",
-    "version-dll-assets/speed-battle.dll"
+    "version-dll-assets/speed-battle.dll",
+    "使用说明/栗子看海工具2.0.4-三维地图编辑图解手册.html"
   ],
   "protectedFiles": [
     "kanhai-config.json",
